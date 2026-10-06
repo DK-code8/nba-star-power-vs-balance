@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (re-pulled from the API)
+data/raw/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
