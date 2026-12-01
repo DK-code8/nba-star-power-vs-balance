@@ -1,0 +1,893 @@
+season,team_id,team_name,conference,conf_seed,wins,losses,win_pct,playoff_wins,playoff_losses,playoff_round_reached,playoff_rounds_won,made_playoffs,champion,playoff_result
+1996-97,1610612741,Chicago Bulls,East,1,69,13,0.841,15,4,4,4,True,True,Champion
+1996-97,1610612762,Utah Jazz,West,1,64,18,0.78,13,7,4,3,True,False,NBA Finals
+1996-97,1610612748,Miami Heat,East,2,61,21,0.744,8,9,3,2,True,False,Conf Finals
+1996-97,1610612745,Houston Rockets,West,2,57,25,0.695,9,7,3,2,True,False,Conf Finals
+1996-97,1610612760,Seattle SuperSonics,West,2,57,25,0.695,6,6,2,1,True,False,Conf Semifinals
+1996-97,1610612752,New York Knicks,East,3,57,25,0.695,6,4,2,1,True,False,Conf Semifinals
+1996-97,1610612747,Los Angeles Lakers,West,4,56,26,0.683,4,5,2,1,True,False,Conf Semifinals
+1996-97,1610612737,Atlanta Hawks,East,4,56,26,0.683,4,6,2,1,True,False,Conf Semifinals
+1996-97,1610612766,Charlotte Hornets,East,5,54,28,0.659,0,3,1,0,True,False,First Round
+1996-97,1610612765,Detroit Pistons,East,5,54,28,0.659,2,3,1,0,True,False,First Round
+1996-97,1610612757,Portland Trail Blazers,West,5,49,33,0.598,1,3,1,0,True,False,First Round
+1996-97,1610612753,Orlando Magic,East,7,45,37,0.549,2,3,1,0,True,False,First Round
+1996-97,1610612764,Washington Bullets,East,8,44,38,0.537,0,3,1,0,True,False,First Round
+1996-97,1610612739,Cleveland Cavaliers,East,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612756,Phoenix Suns,West,6,40,42,0.488,2,3,1,0,True,False,First Round
+1996-97,1610612750,Minnesota Timberwolves,West,6,40,42,0.488,0,3,1,0,True,False,First Round
+1996-97,1610612754,Indiana Pacers,East,10,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612746,Los Angeles Clippers,West,8,36,46,0.439,0,3,1,0,True,False,First Round
+1996-97,1610612758,Sacramento Kings,West,9,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612749,Milwaukee Bucks,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612744,Golden State Warriors,West,10,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612761,Toronto Raptors,East,12,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612751,New Jersey Nets,East,13,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612742,Dallas Mavericks,West,11,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612755,Philadelphia 76ers,East,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612743,Denver Nuggets,West,12,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612759,San Antonio Spurs,West,13,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612738,Boston Celtics,East,15,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+1996-97,1610612763,Vancouver Grizzlies,West,14,14,68,0.171,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612741,Chicago Bulls,East,1,62,20,0.756,15,6,4,4,True,True,Champion
+1997-98,1610612762,Utah Jazz,West,1,62,20,0.756,13,7,4,3,True,False,NBA Finals
+1997-98,1610612747,Los Angeles Lakers,West,2,61,21,0.744,7,6,3,2,True,False,Conf Finals
+1997-98,1610612760,Seattle SuperSonics,West,2,61,21,0.744,4,6,2,1,True,False,Conf Semifinals
+1997-98,1610612754,Indiana Pacers,East,3,58,24,0.707,10,6,3,2,True,False,Conf Finals
+1997-98,1610612756,Phoenix Suns,West,4,56,26,0.683,1,3,1,0,True,False,First Round
+1997-98,1610612759,San Antonio Spurs,West,4,56,26,0.683,4,5,2,1,True,False,Conf Semifinals
+1997-98,1610612748,Miami Heat,East,2,55,27,0.671,2,3,1,0,True,False,First Round
+1997-98,1610612766,Charlotte Hornets,East,4,51,31,0.622,4,5,2,1,True,False,Conf Semifinals
+1997-98,1610612737,Atlanta Hawks,East,5,50,32,0.61,1,3,1,0,True,False,First Round
+1997-98,1610612739,Cleveland Cavaliers,East,6,47,35,0.573,1,3,1,0,True,False,First Round
+1997-98,1610612757,Portland Trail Blazers,West,6,46,36,0.561,1,3,1,0,True,False,First Round
+1997-98,1610612750,Minnesota Timberwolves,West,7,45,37,0.549,2,3,1,0,True,False,First Round
+1997-98,1610612751,New Jersey Nets,East,7,43,39,0.524,0,3,1,0,True,False,First Round
+1997-98,1610612752,New York Knicks,East,7,43,39,0.524,4,6,2,1,True,False,Conf Semifinals
+1997-98,1610612764,Washington Wizards,East,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612745,Houston Rockets,West,8,41,41,0.5,2,3,1,0,True,False,First Round
+1997-98,1610612753,Orlando Magic,East,10,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612765,Detroit Pistons,East,11,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612738,Boston Celtics,East,12,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612749,Milwaukee Bucks,East,12,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612755,Philadelphia 76ers,East,14,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612758,Sacramento Kings,West,9,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612742,Dallas Mavericks,West,10,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612744,Golden State Warriors,West,11,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612763,Vancouver Grizzlies,West,11,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612746,Los Angeles Clippers,West,13,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612761,Toronto Raptors,East,15,16,66,0.195,0,0,0,0,False,False,Missed playoffs
+1997-98,1610612743,Denver Nuggets,West,14,11,71,0.134,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612759,San Antonio Spurs,West,1,37,13,0.74,15,2,4,4,True,True,Champion
+1998-99,1610612762,Utah Jazz,West,1,37,13,0.74,5,6,2,1,True,False,Conf Semifinals
+1998-99,1610612757,Portland Trail Blazers,West,3,35,15,0.7,7,6,3,2,True,False,Conf Finals
+1998-99,1610612748,Miami Heat,East,1,33,17,0.66,2,3,1,0,True,False,First Round
+1998-99,1610612753,Orlando Magic,East,1,33,17,0.66,1,3,1,0,True,False,First Round
+1998-99,1610612754,Indiana Pacers,East,1,33,17,0.66,9,4,3,2,True,False,Conf Finals
+1998-99,1610612737,Atlanta Hawks,East,4,31,19,0.62,3,6,2,1,True,False,Conf Semifinals
+1998-99,1610612745,Houston Rockets,West,4,31,19,0.62,1,3,1,0,True,False,First Round
+1998-99,1610612747,Los Angeles Lakers,West,4,31,19,0.62,3,5,2,1,True,False,Conf Semifinals
+1998-99,1610612765,Detroit Pistons,East,5,29,21,0.58,2,3,1,0,True,False,First Round
+1998-99,1610612749,Milwaukee Bucks,East,6,28,22,0.56,0,3,1,0,True,False,First Round
+1998-99,1610612755,Philadelphia 76ers,East,6,28,22,0.56,3,5,2,1,True,False,Conf Semifinals
+1998-99,1610612756,Phoenix Suns,West,6,27,23,0.54,0,3,1,0,True,False,First Round
+1998-99,1610612758,Sacramento Kings,West,6,27,23,0.54,2,3,1,0,True,False,First Round
+1998-99,1610612752,New York Knicks,East,8,27,23,0.54,12,8,4,3,True,False,NBA Finals
+1998-99,1610612766,Charlotte Hornets,East,9,26,24,0.52,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612750,Minnesota Timberwolves,West,8,25,25,0.5,1,3,1,0,True,False,First Round
+1998-99,1610612760,Seattle SuperSonics,West,8,25,25,0.5,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612761,Toronto Raptors,East,10,23,27,0.46,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612739,Cleveland Cavaliers,East,11,22,28,0.44,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612744,Golden State Warriors,West,10,21,29,0.42,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612742,Dallas Mavericks,West,11,19,31,0.38,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612738,Boston Celtics,East,12,19,31,0.38,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612764,Washington Wizards,East,13,18,32,0.36,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612751,New Jersey Nets,East,14,16,34,0.32,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612743,Denver Nuggets,West,12,14,36,0.28,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612741,Chicago Bulls,East,15,13,37,0.26,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612746,Los Angeles Clippers,West,13,9,41,0.18,0,0,0,0,False,False,Missed playoffs
+1998-99,1610612763,Vancouver Grizzlies,West,14,8,42,0.16,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612747,Los Angeles Lakers,West,1,67,15,0.817,15,8,4,4,True,True,Champion
+1999-00,1610612757,Portland Trail Blazers,West,3,59,23,0.72,10,6,3,2,True,False,Conf Finals
+1999-00,1610612754,Indiana Pacers,East,1,56,26,0.683,13,10,4,3,True,False,NBA Finals
+1999-00,1610612762,Utah Jazz,West,2,55,27,0.671,4,6,2,1,True,False,Conf Semifinals
+1999-00,1610612756,Phoenix Suns,West,4,53,29,0.646,4,5,2,1,True,False,Conf Semifinals
+1999-00,1610612759,San Antonio Spurs,West,4,53,29,0.646,1,3,1,0,True,False,First Round
+1999-00,1610612748,Miami Heat,East,2,52,30,0.634,6,4,2,1,True,False,Conf Semifinals
+1999-00,1610612752,New York Knicks,East,3,50,32,0.61,9,7,3,2,True,False,Conf Finals
+1999-00,1610612750,Minnesota Timberwolves,West,6,50,32,0.61,1,3,1,0,True,False,First Round
+1999-00,1610612755,Philadelphia 76ers,East,4,49,33,0.598,5,5,2,1,True,False,Conf Semifinals
+1999-00,1610612766,Charlotte Hornets,East,4,49,33,0.598,1,3,1,0,True,False,First Round
+1999-00,1610612761,Toronto Raptors,East,6,45,37,0.549,0,3,1,0,True,False,First Round
+1999-00,1610612760,Seattle SuperSonics,West,7,45,37,0.549,2,3,1,0,True,False,First Round
+1999-00,1610612758,Sacramento Kings,West,8,44,38,0.537,2,3,1,0,True,False,First Round
+1999-00,1610612749,Milwaukee Bucks,East,7,42,40,0.512,2,3,1,0,True,False,First Round
+1999-00,1610612765,Detroit Pistons,East,7,42,40,0.512,0,3,1,0,True,False,First Round
+1999-00,1610612753,Orlando Magic,East,9,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612742,Dallas Mavericks,West,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612738,Boston Celtics,East,10,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612743,Denver Nuggets,West,10,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612745,Houston Rockets,West,11,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612739,Cleveland Cavaliers,East,11,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612751,New Jersey Nets,East,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612764,Washington Wizards,East,13,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612737,Atlanta Hawks,East,14,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612763,Vancouver Grizzlies,West,12,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612744,Golden State Warriors,West,13,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612741,Chicago Bulls,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+1999-00,1610612746,Los Angeles Clippers,West,14,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612759,San Antonio Spurs,West,1,58,24,0.707,7,6,3,2,True,False,Conf Finals
+2000-01,1610612755,Philadelphia 76ers,East,1,56,26,0.683,12,11,4,3,True,False,NBA Finals
+2000-01,1610612747,Los Angeles Lakers,West,2,56,26,0.683,15,1,4,4,True,True,Champion
+2000-01,1610612758,Sacramento Kings,West,3,55,27,0.671,3,5,2,1,True,False,Conf Semifinals
+2000-01,1610612742,Dallas Mavericks,West,4,53,29,0.646,4,6,2,1,True,False,Conf Semifinals
+2000-01,1610612762,Utah Jazz,West,4,53,29,0.646,2,3,1,0,True,False,First Round
+2000-01,1610612749,Milwaukee Bucks,East,2,52,30,0.634,10,8,3,2,True,False,Conf Finals
+2000-01,1610612756,Phoenix Suns,West,6,51,31,0.622,1,3,1,0,True,False,First Round
+2000-01,1610612748,Miami Heat,East,3,50,32,0.61,0,3,1,0,True,False,First Round
+2000-01,1610612757,Portland Trail Blazers,West,7,50,32,0.61,0,3,1,0,True,False,First Round
+2000-01,1610612752,New York Knicks,East,4,48,34,0.585,2,3,1,0,True,False,First Round
+2000-01,1610612761,Toronto Raptors,East,5,47,35,0.573,6,6,2,1,True,False,Conf Semifinals
+2000-01,1610612750,Minnesota Timberwolves,West,8,47,35,0.573,1,3,1,0,True,False,First Round
+2000-01,1610612766,Charlotte Hornets,East,6,46,36,0.561,6,4,2,1,True,False,Conf Semifinals
+2000-01,1610612745,Houston Rockets,West,9,45,37,0.549,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612760,Seattle SuperSonics,West,10,44,38,0.537,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612753,Orlando Magic,East,7,43,39,0.524,1,3,1,0,True,False,First Round
+2000-01,1610612754,Indiana Pacers,East,8,41,41,0.5,1,3,1,0,True,False,First Round
+2000-01,1610612743,Denver Nuggets,West,11,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612738,Boston Celtics,East,9,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612765,Detroit Pistons,East,10,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612746,Los Angeles Clippers,West,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612739,Cleveland Cavaliers,East,11,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612751,New Jersey Nets,East,12,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612737,Atlanta Hawks,East,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612763,Vancouver Grizzlies,West,13,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612764,Washington Wizards,East,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612744,Golden State Warriors,West,14,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2000-01,1610612741,Chicago Bulls,East,15,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612758,Sacramento Kings,West,1,61,21,0.744,10,6,3,2,True,False,Conf Finals
+2001-02,1610612759,San Antonio Spurs,West,2,58,24,0.707,4,6,2,1,True,False,Conf Semifinals
+2001-02,1610612747,Los Angeles Lakers,West,3,58,24,0.707,15,4,4,4,True,True,Champion
+2001-02,1610612742,Dallas Mavericks,West,4,57,25,0.695,4,4,2,1,True,False,Conf Semifinals
+2001-02,1610612751,New Jersey Nets,East,1,52,30,0.634,11,9,4,3,True,False,NBA Finals
+2001-02,1610612765,Detroit Pistons,East,2,50,32,0.61,4,6,2,1,True,False,Conf Semifinals
+2001-02,1610612750,Minnesota Timberwolves,West,5,50,32,0.61,0,3,1,0,True,False,First Round
+2001-02,1610612738,Boston Celtics,East,3,49,33,0.598,9,7,3,2,True,False,Conf Finals
+2001-02,1610612757,Portland Trail Blazers,West,6,49,33,0.598,0,3,1,0,True,False,First Round
+2001-02,1610612760,Seattle SuperSonics,West,7,45,37,0.549,2,3,1,0,True,False,First Round
+2001-02,1610612766,Charlotte Hornets,East,4,44,38,0.537,4,5,2,1,True,False,Conf Semifinals
+2001-02,1610612753,Orlando Magic,East,5,44,38,0.537,1,3,1,0,True,False,First Round
+2001-02,1610612762,Utah Jazz,West,8,44,38,0.537,1,3,1,0,True,False,First Round
+2001-02,1610612755,Philadelphia 76ers,East,6,43,39,0.524,2,3,1,0,True,False,First Round
+2001-02,1610612761,Toronto Raptors,East,7,42,40,0.512,2,3,1,0,True,False,First Round
+2001-02,1610612754,Indiana Pacers,East,8,42,40,0.512,2,3,1,0,True,False,First Round
+2001-02,1610612749,Milwaukee Bucks,East,9,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612746,Los Angeles Clippers,West,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612764,Washington Wizards,East,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612756,Phoenix Suns,West,10,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612748,Miami Heat,East,11,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612737,Atlanta Hawks,East,12,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612752,New York Knicks,East,13,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612739,Cleveland Cavaliers,East,14,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612745,Houston Rockets,West,11,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612743,Denver Nuggets,West,12,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612763,Memphis Grizzlies,West,13,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612744,Golden State Warriors,West,14,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2001-02,1610612741,Chicago Bulls,East,15,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612759,San Antonio Spurs,West,1,60,22,0.732,16,8,4,4,True,True,Champion
+2002-03,1610612742,Dallas Mavericks,West,3,60,22,0.732,10,10,3,2,True,False,Conf Finals
+2002-03,1610612758,Sacramento Kings,West,2,59,23,0.72,7,5,2,1,True,False,Conf Semifinals
+2002-03,1610612750,Minnesota Timberwolves,West,4,51,31,0.622,2,4,1,0,True,False,First Round
+2002-03,1610612765,Detroit Pistons,East,1,50,32,0.61,8,9,3,2,True,False,Conf Finals
+2002-03,1610612747,Los Angeles Lakers,West,5,50,32,0.61,6,6,2,1,True,False,Conf Semifinals
+2002-03,1610612757,Portland Trail Blazers,West,6,50,32,0.61,3,4,1,0,True,False,First Round
+2002-03,1610612751,New Jersey Nets,East,2,49,33,0.598,14,6,4,3,True,False,NBA Finals
+2002-03,1610612754,Indiana Pacers,East,3,48,34,0.585,2,4,1,0,True,False,First Round
+2002-03,1610612755,Philadelphia 76ers,East,4,48,34,0.585,6,6,2,1,True,False,Conf Semifinals
+2002-03,1610612740,New Orleans Hornets,East,5,47,35,0.573,2,4,1,0,True,False,First Round
+2002-03,1610612762,Utah Jazz,West,7,47,35,0.573,1,4,1,0,True,False,First Round
+2002-03,1610612738,Boston Celtics,East,6,44,38,0.537,4,6,2,1,True,False,Conf Semifinals
+2002-03,1610612756,Phoenix Suns,West,8,44,38,0.537,2,4,1,0,True,False,First Round
+2002-03,1610612745,Houston Rockets,West,9,43,39,0.524,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612749,Milwaukee Bucks,East,7,42,40,0.512,2,4,1,0,True,False,First Round
+2002-03,1610612753,Orlando Magic,East,8,42,40,0.512,3,4,1,0,True,False,First Round
+2002-03,1610612760,Seattle SuperSonics,West,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612744,Golden State Warriors,West,11,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612764,Washington Wizards,East,9,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612752,New York Knicks,East,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612737,Atlanta Hawks,East,11,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612741,Chicago Bulls,East,12,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612763,Memphis Grizzlies,West,12,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612746,Los Angeles Clippers,West,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612748,Miami Heat,East,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612761,Toronto Raptors,East,14,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612743,Denver Nuggets,West,14,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2002-03,1610612739,Cleveland Cavaliers,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612754,Indiana Pacers,East,1,61,21,0.744,10,6,3,2,True,False,Conf Finals
+2003-04,1610612750,Minnesota Timberwolves,West,1,58,24,0.707,10,8,3,2,True,False,Conf Finals
+2003-04,1610612759,San Antonio Spurs,West,3,57,25,0.695,6,4,2,1,True,False,Conf Semifinals
+2003-04,1610612747,Los Angeles Lakers,West,2,56,26,0.683,13,9,4,3,True,False,NBA Finals
+2003-04,1610612758,Sacramento Kings,West,4,55,27,0.671,7,5,2,1,True,False,Conf Semifinals
+2003-04,1610612765,Detroit Pistons,East,3,54,28,0.659,16,7,4,4,True,True,Champion
+2003-04,1610612742,Dallas Mavericks,West,5,52,30,0.634,1,4,1,0,True,False,First Round
+2003-04,1610612763,Memphis Grizzlies,West,6,50,32,0.61,0,4,1,0,True,False,First Round
+2003-04,1610612751,New Jersey Nets,East,2,47,35,0.573,7,4,2,1,True,False,Conf Semifinals
+2003-04,1610612745,Houston Rockets,West,7,45,37,0.549,1,4,1,0,True,False,First Round
+2003-04,1610612743,Denver Nuggets,West,8,43,39,0.524,1,4,1,0,True,False,First Round
+2003-04,1610612748,Miami Heat,East,4,42,40,0.512,6,7,2,1,True,False,Conf Semifinals
+2003-04,1610612762,Utah Jazz,West,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612740,New Orleans Hornets,East,5,41,41,0.5,3,4,1,0,True,False,First Round
+2003-04,1610612749,Milwaukee Bucks,East,6,41,41,0.5,1,4,1,0,True,False,First Round
+2003-04,1610612757,Portland Trail Blazers,West,10,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612752,New York Knicks,East,7,39,43,0.476,0,4,1,0,True,False,First Round
+2003-04,1610612744,Golden State Warriors,West,11,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612760,Seattle SuperSonics,West,12,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612738,Boston Celtics,East,8,36,46,0.439,0,4,1,0,True,False,First Round
+2003-04,1610612739,Cleveland Cavaliers,East,9,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612761,Toronto Raptors,East,10,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612755,Philadelphia 76ers,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612756,Phoenix Suns,West,13,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612737,Atlanta Hawks,East,12,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612746,Los Angeles Clippers,West,14,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612764,Washington Wizards,East,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612741,Chicago Bulls,East,14,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2003-04,1610612753,Orlando Magic,East,15,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612756,Phoenix Suns,West,1,62,20,0.756,9,6,3,2,True,False,Conf Finals
+2004-05,1610612748,Miami Heat,East,1,59,23,0.72,11,4,3,2,True,False,Conf Finals
+2004-05,1610612759,San Antonio Spurs,West,2,59,23,0.72,16,7,4,4,True,True,Champion
+2004-05,1610612742,Dallas Mavericks,West,3,58,24,0.707,6,7,2,1,True,False,Conf Semifinals
+2004-05,1610612765,Detroit Pistons,East,2,54,28,0.659,15,10,4,3,True,False,NBA Finals
+2004-05,1610612760,Seattle SuperSonics,West,4,52,30,0.634,6,5,2,1,True,False,Conf Semifinals
+2004-05,1610612745,Houston Rockets,West,5,51,31,0.622,3,4,1,0,True,False,First Round
+2004-05,1610612758,Sacramento Kings,West,6,50,32,0.61,1,4,1,0,True,False,First Round
+2004-05,1610612743,Denver Nuggets,West,7,49,33,0.598,1,4,1,0,True,False,First Round
+2004-05,1610612741,Chicago Bulls,East,3,47,35,0.573,2,4,1,0,True,False,First Round
+2004-05,1610612738,Boston Celtics,East,4,45,37,0.549,3,4,1,0,True,False,First Round
+2004-05,1610612764,Washington Wizards,East,5,45,37,0.549,4,6,2,1,True,False,Conf Semifinals
+2004-05,1610612763,Memphis Grizzlies,West,8,45,37,0.549,0,4,1,0,True,False,First Round
+2004-05,1610612754,Indiana Pacers,East,6,44,38,0.537,6,7,2,1,True,False,Conf Semifinals
+2004-05,1610612750,Minnesota Timberwolves,West,9,44,38,0.537,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612755,Philadelphia 76ers,East,7,43,39,0.524,1,4,1,0,True,False,First Round
+2004-05,1610612751,New Jersey Nets,East,8,42,40,0.512,0,4,1,0,True,False,First Round
+2004-05,1610612739,Cleveland Cavaliers,East,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612746,Los Angeles Clippers,West,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612753,Orlando Magic,East,10,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612747,Los Angeles Lakers,West,11,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612744,Golden State Warriors,West,12,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612761,Toronto Raptors,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612752,New York Knicks,East,12,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612749,Milwaukee Bucks,East,13,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612757,Portland Trail Blazers,West,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612762,Utah Jazz,West,14,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612766,Charlotte Bobcats,East,14,18,64,0.22,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612740,New Orleans Hornets,West,15,18,64,0.22,0,0,0,0,False,False,Missed playoffs
+2004-05,1610612737,Atlanta Hawks,East,15,13,69,0.159,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612765,Detroit Pistons,East,1,64,18,0.78,10,8,3,2,True,False,Conf Finals
+2005-06,1610612759,San Antonio Spurs,West,1,63,19,0.768,7,6,2,1,True,False,Conf Semifinals
+2005-06,1610612742,Dallas Mavericks,West,2,60,22,0.732,14,9,4,3,True,False,NBA Finals
+2005-06,1610612756,Phoenix Suns,West,3,54,28,0.659,10,10,3,2,True,False,Conf Finals
+2005-06,1610612748,Miami Heat,East,2,52,30,0.634,16,7,4,4,True,True,Champion
+2005-06,1610612739,Cleveland Cavaliers,East,3,50,32,0.61,7,6,2,1,True,False,Conf Semifinals
+2005-06,1610612751,New Jersey Nets,East,4,49,33,0.598,5,6,2,1,True,False,Conf Semifinals
+2005-06,1610612763,Memphis Grizzlies,West,5,49,33,0.598,0,4,1,0,True,False,First Round
+2005-06,1610612746,Los Angeles Clippers,West,6,47,35,0.573,7,5,2,1,True,False,Conf Semifinals
+2005-06,1610612747,Los Angeles Lakers,West,7,45,37,0.549,3,4,1,0,True,False,First Round
+2005-06,1610612743,Denver Nuggets,West,4,44,38,0.537,1,4,1,0,True,False,First Round
+2005-06,1610612758,Sacramento Kings,West,8,44,38,0.537,2,4,1,0,True,False,First Round
+2005-06,1610612764,Washington Wizards,East,5,42,40,0.512,2,4,1,0,True,False,First Round
+2005-06,1610612754,Indiana Pacers,East,6,41,41,0.5,2,4,1,0,True,False,First Round
+2005-06,1610612741,Chicago Bulls,East,7,41,41,0.5,2,4,1,0,True,False,First Round
+2005-06,1610612762,Utah Jazz,West,9,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612749,Milwaukee Bucks,East,8,40,42,0.481,1,4,1,0,True,False,First Round
+2005-06,1610612755,Philadelphia 76ers,East,9,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612740,New Orleans/Oklahoma City Hornets,West,10,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612753,Orlando Magic,East,10,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612760,Seattle SuperSonics,West,11,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612745,Houston Rockets,West,12,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612744,Golden State Warriors,West,13,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612738,Boston Celtics,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612750,Minnesota Timberwolves,West,14,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612761,Toronto Raptors,East,12,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612766,Charlotte Bobcats,East,13,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612737,Atlanta Hawks,East,14,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612752,New York Knicks,East,15,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2005-06,1610612757,Portland Trail Blazers,West,15,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612742,Dallas Mavericks,West,1,67,15,0.817,2,4,1,0,True,False,First Round
+2006-07,1610612756,Phoenix Suns,West,2,61,21,0.744,6,5,2,1,True,False,Conf Semifinals
+2006-07,1610612759,San Antonio Spurs,West,3,58,24,0.707,16,4,4,4,True,True,Champion
+2006-07,1610612765,Detroit Pistons,East,1,53,29,0.646,10,6,3,2,True,False,Conf Finals
+2006-07,1610612745,Houston Rockets,West,5,52,30,0.634,3,4,1,0,True,False,First Round
+2006-07,1610612762,Utah Jazz,West,4,51,31,0.622,9,8,3,2,True,False,Conf Finals
+2006-07,1610612739,Cleveland Cavaliers,East,2,50,32,0.61,12,8,4,3,True,False,NBA Finals
+2006-07,1610612741,Chicago Bulls,East,5,49,33,0.598,6,4,2,1,True,False,Conf Semifinals
+2006-07,1610612761,Toronto Raptors,East,3,47,35,0.573,2,4,1,0,True,False,First Round
+2006-07,1610612743,Denver Nuggets,West,6,45,37,0.549,1,4,1,0,True,False,First Round
+2006-07,1610612748,Miami Heat,East,4,44,38,0.537,0,4,1,0,True,False,First Round
+2006-07,1610612747,Los Angeles Lakers,West,7,42,40,0.512,1,4,1,0,True,False,First Round
+2006-07,1610612744,Golden State Warriors,West,8,42,40,0.512,5,6,2,1,True,False,Conf Semifinals
+2006-07,1610612751,New Jersey Nets,East,6,41,41,0.5,6,6,2,1,True,False,Conf Semifinals
+2006-07,1610612764,Washington Wizards,East,7,41,41,0.5,0,4,1,0,True,False,First Round
+2006-07,1610612753,Orlando Magic,East,8,40,42,0.488,0,4,1,0,True,False,First Round
+2006-07,1610612746,Los Angeles Clippers,West,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612740,New Orleans/Oklahoma City Hornets,West,10,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612754,Indiana Pacers,East,9,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612755,Philadelphia 76ers,East,10,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612758,Sacramento Kings,West,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612766,Charlotte Bobcats,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612752,New York Knicks,East,12,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612757,Portland Trail Blazers,West,12,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612750,Minnesota Timberwolves,West,13,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612760,Seattle SuperSonics,West,14,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612737,Atlanta Hawks,East,13,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612749,Milwaukee Bucks,East,14,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612738,Boston Celtics,East,15,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2006-07,1610612763,Memphis Grizzlies,West,15,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612738,Boston Celtics,East,1,66,16,0.805,16,10,4,4,True,True,Champion
+2007-08,1610612765,Detroit Pistons,East,2,59,23,0.72,10,7,3,2,True,False,Conf Finals
+2007-08,1610612747,Los Angeles Lakers,West,1,57,25,0.695,14,7,4,3,True,False,NBA Finals
+2007-08,1610612740,New Orleans Hornets,West,2,56,26,0.683,7,5,2,1,True,False,Conf Semifinals
+2007-08,1610612759,San Antonio Spurs,West,3,56,26,0.683,9,8,3,2,True,False,Conf Finals
+2007-08,1610612745,Houston Rockets,West,5,55,27,0.671,2,4,1,0,True,False,First Round
+2007-08,1610612756,Phoenix Suns,West,6,55,27,0.671,1,4,1,0,True,False,First Round
+2007-08,1610612762,Utah Jazz,West,4,54,28,0.659,6,6,2,1,True,False,Conf Semifinals
+2007-08,1610612753,Orlando Magic,East,3,52,30,0.634,5,5,2,1,True,False,Conf Semifinals
+2007-08,1610612742,Dallas Mavericks,West,7,51,31,0.622,1,4,1,0,True,False,First Round
+2007-08,1610612743,Denver Nuggets,West,8,50,32,0.61,0,4,1,0,True,False,First Round
+2007-08,1610612744,Golden State Warriors,West,9,48,34,0.585,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612739,Cleveland Cavaliers,East,4,45,37,0.549,7,6,2,1,True,False,Conf Semifinals
+2007-08,1610612764,Washington Wizards,East,5,43,39,0.524,2,4,1,0,True,False,First Round
+2007-08,1610612761,Toronto Raptors,East,6,41,41,0.5,1,4,1,0,True,False,First Round
+2007-08,1610612757,Portland Trail Blazers,West,10,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612755,Philadelphia 76ers,East,7,40,42,0.488,2,4,1,0,True,False,First Round
+2007-08,1610612758,Sacramento Kings,West,11,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612737,Atlanta Hawks,East,8,37,45,0.451,3,4,1,0,True,False,First Round
+2007-08,1610612754,Indiana Pacers,East,9,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612751,New Jersey Nets,East,10,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612741,Chicago Bulls,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612766,Charlotte Bobcats,East,12,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612749,Milwaukee Bucks,East,13,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612746,Los Angeles Clippers,West,12,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612752,New York Knicks,East,14,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612750,Minnesota Timberwolves,West,13,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612763,Memphis Grizzlies,West,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612760,Seattle SuperSonics,West,15,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+2007-08,1610612748,Miami Heat,East,15,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612739,Cleveland Cavaliers,East,1,66,16,0.805,10,4,3,2,True,False,Conf Finals
+2008-09,1610612747,Los Angeles Lakers,West,1,65,17,0.793,16,7,4,4,True,True,Champion
+2008-09,1610612738,Boston Celtics,East,2,62,20,0.756,7,7,2,1,True,False,Conf Semifinals
+2008-09,1610612753,Orlando Magic,East,3,59,23,0.72,13,11,4,3,True,False,NBA Finals
+2008-09,1610612743,Denver Nuggets,West,2,54,28,0.659,10,6,3,2,True,False,Conf Finals
+2008-09,1610612759,San Antonio Spurs,West,3,54,28,0.659,1,4,1,0,True,False,First Round
+2008-09,1610612757,Portland Trail Blazers,West,4,54,28,0.659,2,4,1,0,True,False,First Round
+2008-09,1610612745,Houston Rockets,West,5,53,29,0.646,7,6,2,1,True,False,Conf Semifinals
+2008-09,1610612742,Dallas Mavericks,West,6,50,32,0.61,5,5,2,1,True,False,Conf Semifinals
+2008-09,1610612740,New Orleans Hornets,West,7,49,33,0.598,1,4,1,0,True,False,First Round
+2008-09,1610612762,Utah Jazz,West,8,48,34,0.585,1,4,1,0,True,False,First Round
+2008-09,1610612737,Atlanta Hawks,East,4,47,35,0.573,4,7,2,1,True,False,Conf Semifinals
+2008-09,1610612756,Phoenix Suns,West,9,46,36,0.561,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612748,Miami Heat,East,5,43,39,0.524,3,4,1,0,True,False,First Round
+2008-09,1610612755,Philadelphia 76ers,East,6,41,41,0.5,2,4,1,0,True,False,First Round
+2008-09,1610612741,Chicago Bulls,East,7,41,41,0.5,3,4,1,0,True,False,First Round
+2008-09,1610612765,Detroit Pistons,East,8,39,43,0.476,0,4,1,0,True,False,First Round
+2008-09,1610612754,Indiana Pacers,East,9,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612766,Charlotte Bobcats,East,10,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612751,New Jersey Nets,East,11,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612749,Milwaukee Bucks,East,12,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612761,Toronto Raptors,East,13,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612752,New York Knicks,East,14,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612744,Golden State Warriors,West,10,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612750,Minnesota Timberwolves,West,11,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612763,Memphis Grizzlies,West,12,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612760,Oklahoma City Thunder,West,13,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612746,Los Angeles Clippers,West,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612764,Washington Wizards,East,15,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2008-09,1610612758,Sacramento Kings,West,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612739,Cleveland Cavaliers,East,1,61,21,0.744,6,5,2,1,True,False,Conf Semifinals
+2009-10,1610612753,Orlando Magic,East,2,59,23,0.72,10,4,3,2,True,False,Conf Finals
+2009-10,1610612747,Los Angeles Lakers,West,1,57,25,0.695,16,7,4,4,True,True,Champion
+2009-10,1610612742,Dallas Mavericks,West,2,55,27,0.671,2,4,1,0,True,False,First Round
+2009-10,1610612756,Phoenix Suns,West,3,54,28,0.659,10,6,3,2,True,False,Conf Finals
+2009-10,1610612737,Atlanta Hawks,East,3,53,29,0.646,4,7,2,1,True,False,Conf Semifinals
+2009-10,1610612743,Denver Nuggets,West,4,53,29,0.646,2,4,1,0,True,False,First Round
+2009-10,1610612762,Utah Jazz,West,5,53,29,0.646,4,6,2,1,True,False,Conf Semifinals
+2009-10,1610612738,Boston Celtics,East,4,50,32,0.61,15,9,4,3,True,False,NBA Finals
+2009-10,1610612757,Portland Trail Blazers,West,6,50,32,0.61,2,4,1,0,True,False,First Round
+2009-10,1610612759,San Antonio Spurs,West,7,50,32,0.61,4,6,2,1,True,False,Conf Semifinals
+2009-10,1610612760,Oklahoma City Thunder,West,8,50,32,0.61,2,4,1,0,True,False,First Round
+2009-10,1610612748,Miami Heat,East,5,47,35,0.573,1,4,1,0,True,False,First Round
+2009-10,1610612749,Milwaukee Bucks,East,6,46,36,0.561,3,4,1,0,True,False,First Round
+2009-10,1610612766,Charlotte Bobcats,East,7,44,38,0.537,0,4,1,0,True,False,First Round
+2009-10,1610612745,Houston Rockets,West,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612741,Chicago Bulls,East,8,41,41,0.5,1,4,1,0,True,False,First Round
+2009-10,1610612761,Toronto Raptors,East,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612763,Memphis Grizzlies,West,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612740,New Orleans Hornets,West,11,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612754,Indiana Pacers,East,10,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612752,New York Knicks,East,11,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612746,Los Angeles Clippers,West,12,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612765,Detroit Pistons,East,12,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612755,Philadelphia 76ers,East,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612744,Golden State Warriors,West,13,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612764,Washington Wizards,East,14,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612758,Sacramento Kings,West,14,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612750,Minnesota Timberwolves,West,15,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2009-10,1610612751,New Jersey Nets,East,15,12,70,0.146,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612741,Chicago Bulls,East,1,62,20,0.756,9,7,3,2,True,False,Conf Finals
+2010-11,1610612759,San Antonio Spurs,West,1,61,21,0.744,2,4,1,0,True,False,First Round
+2010-11,1610612748,Miami Heat,East,2,58,24,0.707,14,7,4,3,True,False,NBA Finals
+2010-11,1610612747,Los Angeles Lakers,West,2,57,25,0.695,4,6,2,1,True,False,Conf Semifinals
+2010-11,1610612742,Dallas Mavericks,West,3,57,25,0.695,16,5,4,4,True,True,Champion
+2010-11,1610612738,Boston Celtics,East,3,56,26,0.683,5,4,2,1,True,False,Conf Semifinals
+2010-11,1610612760,Oklahoma City Thunder,West,4,55,27,0.671,9,8,3,2,True,False,Conf Finals
+2010-11,1610612753,Orlando Magic,East,4,52,30,0.634,2,4,1,0,True,False,First Round
+2010-11,1610612743,Denver Nuggets,West,5,50,32,0.61,1,4,1,0,True,False,First Round
+2010-11,1610612757,Portland Trail Blazers,West,6,48,34,0.585,2,4,1,0,True,False,First Round
+2010-11,1610612740,New Orleans Hornets,West,7,46,36,0.561,2,4,1,0,True,False,First Round
+2010-11,1610612763,Memphis Grizzlies,West,8,46,36,0.561,7,6,2,1,True,False,Conf Semifinals
+2010-11,1610612737,Atlanta Hawks,East,5,44,38,0.537,6,6,2,1,True,False,Conf Semifinals
+2010-11,1610612745,Houston Rockets,West,9,43,39,0.524,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612752,New York Knicks,East,6,42,40,0.512,0,4,1,0,True,False,First Round
+2010-11,1610612755,Philadelphia 76ers,East,7,41,41,0.5,1,4,1,0,True,False,First Round
+2010-11,1610612756,Phoenix Suns,West,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612762,Utah Jazz,West,11,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612754,Indiana Pacers,East,8,37,45,0.451,1,4,1,0,True,False,First Round
+2010-11,1610612744,Golden State Warriors,West,12,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612749,Milwaukee Bucks,East,9,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612766,Charlotte Bobcats,East,10,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612746,Los Angeles Clippers,West,13,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612765,Detroit Pistons,East,11,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612751,New Jersey Nets,East,12,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612758,Sacramento Kings,West,14,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612764,Washington Wizards,East,13,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612761,Toronto Raptors,East,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612739,Cleveland Cavaliers,East,15,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2010-11,1610612750,Minnesota Timberwolves,West,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612741,Chicago Bulls,East,1,50,16,0.758,2,4,1,0,True,False,First Round
+2011-12,1610612759,San Antonio Spurs,West,1,50,16,0.758,10,4,3,2,True,False,Conf Finals
+2011-12,1610612760,Oklahoma City Thunder,West,2,47,19,0.712,13,7,4,3,True,False,NBA Finals
+2011-12,1610612748,Miami Heat,East,2,46,20,0.697,16,7,4,4,True,True,Champion
+2011-12,1610612754,Indiana Pacers,East,3,42,24,0.636,6,5,2,1,True,False,Conf Semifinals
+2011-12,1610612747,Los Angeles Lakers,West,3,41,25,0.621,5,7,2,1,True,False,Conf Semifinals
+2011-12,1610612763,Memphis Grizzlies,West,4,41,25,0.621,3,4,1,0,True,False,First Round
+2011-12,1610612737,Atlanta Hawks,East,5,40,26,0.606,2,4,1,0,True,False,First Round
+2011-12,1610612746,Los Angeles Clippers,West,5,40,26,0.606,4,7,2,1,True,False,Conf Semifinals
+2011-12,1610612738,Boston Celtics,East,4,39,27,0.591,11,9,3,2,True,False,Conf Finals
+2011-12,1610612743,Denver Nuggets,West,6,38,28,0.576,3,4,1,0,True,False,First Round
+2011-12,1610612753,Orlando Magic,East,6,37,29,0.561,1,4,1,0,True,False,First Round
+2011-12,1610612742,Dallas Mavericks,West,7,36,30,0.545,0,4,1,0,True,False,First Round
+2011-12,1610612752,New York Knicks,East,7,36,30,0.545,1,4,1,0,True,False,First Round
+2011-12,1610612762,Utah Jazz,West,8,36,30,0.545,0,4,1,0,True,False,First Round
+2011-12,1610612755,Philadelphia 76ers,East,8,35,31,0.53,7,6,2,1,True,False,Conf Semifinals
+2011-12,1610612745,Houston Rockets,West,9,34,32,0.515,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612756,Phoenix Suns,West,10,33,33,0.5,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612749,Milwaukee Bucks,East,9,31,35,0.47,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612757,Portland Trail Blazers,West,11,28,38,0.424,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612750,Minnesota Timberwolves,West,12,26,40,0.394,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612765,Detroit Pistons,East,10,25,41,0.379,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612761,Toronto Raptors,East,11,23,43,0.348,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612744,Golden State Warriors,West,13,23,43,0.348,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612751,New Jersey Nets,East,12,22,44,0.333,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612758,Sacramento Kings,West,14,22,44,0.333,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612739,Cleveland Cavaliers,East,13,21,45,0.318,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612740,New Orleans Hornets,West,15,21,45,0.318,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612764,Washington Wizards,East,14,20,46,0.303,0,0,0,0,False,False,Missed playoffs
+2011-12,1610612766,Charlotte Bobcats,East,15,7,59,0.106,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612748,Miami Heat,East,1,66,16,0.805,16,7,4,4,True,True,Champion
+2012-13,1610612760,Oklahoma City Thunder,West,1,60,22,0.732,5,6,2,1,True,False,Conf Semifinals
+2012-13,1610612759,San Antonio Spurs,West,2,58,24,0.707,15,6,4,3,True,False,NBA Finals
+2012-13,1610612743,Denver Nuggets,West,3,57,25,0.695,2,4,1,0,True,False,First Round
+2012-13,1610612746,Los Angeles Clippers,West,4,56,26,0.683,2,4,1,0,True,False,First Round
+2012-13,1610612763,Memphis Grizzlies,West,5,56,26,0.683,8,7,3,2,True,False,Conf Finals
+2012-13,1610612752,New York Knicks,East,2,54,28,0.659,6,6,2,1,True,False,Conf Semifinals
+2012-13,1610612754,Indiana Pacers,East,3,49,32,0.605,11,8,3,2,True,False,Conf Finals
+2012-13,1610612751,Brooklyn Nets,East,4,49,33,0.598,3,4,1,0,True,False,First Round
+2012-13,1610612744,Golden State Warriors,West,6,47,35,0.573,6,6,2,1,True,False,Conf Semifinals
+2012-13,1610612741,Chicago Bulls,East,5,45,37,0.549,5,7,2,1,True,False,Conf Semifinals
+2012-13,1610612747,Los Angeles Lakers,West,7,45,37,0.549,0,4,1,0,True,False,First Round
+2012-13,1610612745,Houston Rockets,West,8,45,37,0.549,2,4,1,0,True,False,First Round
+2012-13,1610612737,Atlanta Hawks,East,6,44,38,0.537,2,4,1,0,True,False,First Round
+2012-13,1610612762,Utah Jazz,West,9,43,39,0.524,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612738,Boston Celtics,East,7,41,40,0.506,2,4,1,0,True,False,First Round
+2012-13,1610612742,Dallas Mavericks,West,10,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612749,Milwaukee Bucks,East,8,38,44,0.463,0,4,1,0,True,False,First Round
+2012-13,1610612755,Philadelphia 76ers,East,9,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612761,Toronto Raptors,East,10,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612757,Portland Trail Blazers,West,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612750,Minnesota Timberwolves,West,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612765,Detroit Pistons,East,11,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612764,Washington Wizards,East,12,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612758,Sacramento Kings,West,13,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612740,New Orleans Hornets,West,14,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612756,Phoenix Suns,West,15,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612739,Cleveland Cavaliers,East,13,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612766,Charlotte Bobcats,East,14,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2012-13,1610612753,Orlando Magic,East,15,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612759,San Antonio Spurs,West,1,62,20,0.756,16,7,4,4,True,True,Champion
+2013-14,1610612760,Oklahoma City Thunder,West,2,59,23,0.72,10,9,3,2,True,False,Conf Finals
+2013-14,1610612746,Los Angeles Clippers,West,3,57,25,0.695,6,7,2,1,True,False,Conf Semifinals
+2013-14,1610612754,Indiana Pacers,East,1,56,26,0.683,10,9,3,2,True,False,Conf Finals
+2013-14,1610612748,Miami Heat,East,2,54,28,0.659,13,7,4,3,True,False,NBA Finals
+2013-14,1610612745,Houston Rockets,West,4,54,28,0.659,2,4,1,0,True,False,First Round
+2013-14,1610612757,Portland Trail Blazers,West,5,54,28,0.659,5,6,2,1,True,False,Conf Semifinals
+2013-14,1610612744,Golden State Warriors,West,6,51,31,0.622,3,4,1,0,True,False,First Round
+2013-14,1610612763,Memphis Grizzlies,West,7,50,32,0.61,3,4,1,0,True,False,First Round
+2013-14,1610612742,Dallas Mavericks,West,8,49,33,0.598,3,4,1,0,True,False,First Round
+2013-14,1610612761,Toronto Raptors,East,3,48,34,0.585,3,4,1,0,True,False,First Round
+2013-14,1610612741,Chicago Bulls,East,4,48,34,0.585,1,4,1,0,True,False,First Round
+2013-14,1610612756,Phoenix Suns,West,9,48,34,0.585,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612764,Washington Wizards,East,5,44,38,0.537,6,5,2,1,True,False,Conf Semifinals
+2013-14,1610612751,Brooklyn Nets,East,6,44,38,0.537,5,7,2,1,True,False,Conf Semifinals
+2013-14,1610612766,Charlotte Bobcats,East,7,43,39,0.524,0,4,1,0,True,False,First Round
+2013-14,1610612750,Minnesota Timberwolves,West,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612737,Atlanta Hawks,East,8,38,44,0.463,3,4,1,0,True,False,First Round
+2013-14,1610612752,New York Knicks,East,9,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612743,Denver Nuggets,West,11,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612740,New Orleans Pelicans,West,12,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612739,Cleveland Cavaliers,East,10,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612765,Detroit Pistons,East,11,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612758,Sacramento Kings,West,13,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612747,Los Angeles Lakers,West,14,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612738,Boston Celtics,East,12,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612762,Utah Jazz,West,15,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612753,Orlando Magic,East,13,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612755,Philadelphia 76ers,East,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2013-14,1610612749,Milwaukee Bucks,East,15,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612744,Golden State Warriors,West,1,67,15,0.817,16,5,4,4,True,True,Champion
+2014-15,1610612737,Atlanta Hawks,East,1,60,22,0.732,8,8,3,2,True,False,Conf Finals
+2014-15,1610612745,Houston Rockets,West,2,56,26,0.683,9,8,3,2,True,False,Conf Finals
+2014-15,1610612746,Los Angeles Clippers,West,3,56,26,0.683,7,7,2,1,True,False,Conf Semifinals
+2014-15,1610612763,Memphis Grizzlies,West,5,55,27,0.671,6,5,2,1,True,False,Conf Semifinals
+2014-15,1610612759,San Antonio Spurs,West,6,55,27,0.671,3,4,1,0,True,False,First Round
+2014-15,1610612739,Cleveland Cavaliers,East,2,53,29,0.646,14,6,4,3,True,False,NBA Finals
+2014-15,1610612757,Portland Trail Blazers,West,4,51,31,0.622,1,4,1,0,True,False,First Round
+2014-15,1610612741,Chicago Bulls,East,3,50,32,0.61,6,6,2,1,True,False,Conf Semifinals
+2014-15,1610612742,Dallas Mavericks,West,7,50,32,0.61,1,4,1,0,True,False,First Round
+2014-15,1610612761,Toronto Raptors,East,4,49,33,0.598,0,4,1,0,True,False,First Round
+2014-15,1610612764,Washington Wizards,East,5,46,36,0.561,6,4,2,1,True,False,Conf Semifinals
+2014-15,1610612740,New Orleans Pelicans,West,8,45,37,0.549,0,4,1,0,True,False,First Round
+2014-15,1610612760,Oklahoma City Thunder,West,9,45,37,0.549,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612749,Milwaukee Bucks,East,6,41,41,0.5,2,4,1,0,True,False,First Round
+2014-15,1610612738,Boston Celtics,East,7,40,42,0.488,0,4,1,0,True,False,First Round
+2014-15,1610612756,Phoenix Suns,West,10,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612751,Brooklyn Nets,East,8,38,44,0.463,2,4,1,0,True,False,First Round
+2014-15,1610612754,Indiana Pacers,East,9,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612762,Utah Jazz,West,11,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612748,Miami Heat,East,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612766,Charlotte Hornets,East,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612765,Detroit Pistons,East,12,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612743,Denver Nuggets,West,12,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612758,Sacramento Kings,West,13,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612753,Orlando Magic,East,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612747,Los Angeles Lakers,West,14,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612755,Philadelphia 76ers,East,14,18,64,0.22,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612752,New York Knicks,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2014-15,1610612750,Minnesota Timberwolves,West,15,16,66,0.195,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612744,Golden State Warriors,West,1,73,9,0.89,15,9,4,3,True,False,NBA Finals
+2015-16,1610612759,San Antonio Spurs,West,2,67,15,0.817,6,4,2,1,True,False,Conf Semifinals
+2015-16,1610612739,Cleveland Cavaliers,East,1,57,25,0.695,16,5,4,4,True,True,Champion
+2015-16,1610612761,Toronto Raptors,East,2,56,26,0.683,10,10,3,2,True,False,Conf Finals
+2015-16,1610612760,Oklahoma City Thunder,West,3,55,27,0.671,11,7,3,2,True,False,Conf Finals
+2015-16,1610612746,LA Clippers,West,4,53,29,0.646,2,4,1,0,True,False,First Round
+2015-16,1610612748,Miami Heat,East,3,48,34,0.585,7,7,2,1,True,False,Conf Semifinals
+2015-16,1610612737,Atlanta Hawks,East,4,48,34,0.585,4,6,2,1,True,False,Conf Semifinals
+2015-16,1610612738,Boston Celtics,East,5,48,34,0.585,2,4,1,0,True,False,First Round
+2015-16,1610612766,Charlotte Hornets,East,6,48,34,0.585,3,4,1,0,True,False,First Round
+2015-16,1610612754,Indiana Pacers,East,7,45,37,0.549,3,4,1,0,True,False,First Round
+2015-16,1610612757,Portland Trail Blazers,West,5,44,38,0.537,5,6,2,1,True,False,Conf Semifinals
+2015-16,1610612765,Detroit Pistons,East,8,44,38,0.537,0,4,1,0,True,False,First Round
+2015-16,1610612742,Dallas Mavericks,West,6,42,40,0.512,1,4,1,0,True,False,First Round
+2015-16,1610612763,Memphis Grizzlies,West,7,42,40,0.512,0,4,1,0,True,False,First Round
+2015-16,1610612741,Chicago Bulls,East,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612745,Houston Rockets,West,8,41,41,0.5,1,4,1,0,True,False,First Round
+2015-16,1610612764,Washington Wizards,East,10,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612762,Utah Jazz,West,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612753,Orlando Magic,East,11,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612758,Sacramento Kings,West,10,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612743,Denver Nuggets,West,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612749,Milwaukee Bucks,East,12,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612752,New York Knicks,East,13,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612740,New Orleans Pelicans,West,12,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612750,Minnesota Timberwolves,West,13,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612756,Phoenix Suns,West,14,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612751,Brooklyn Nets,East,14,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612747,Los Angeles Lakers,West,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2015-16,1610612755,Philadelphia 76ers,East,15,10,72,0.122,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612744,Golden State Warriors,West,1,67,15,0.817,16,1,4,4,True,True,Champion
+2016-17,1610612759,San Antonio Spurs,West,2,61,21,0.744,8,8,3,2,True,False,Conf Finals
+2016-17,1610612745,Houston Rockets,West,3,55,27,0.671,6,5,2,1,True,False,Conf Semifinals
+2016-17,1610612738,Boston Celtics,East,1,53,29,0.646,9,9,3,2,True,False,Conf Finals
+2016-17,1610612739,Cleveland Cavaliers,East,2,51,31,0.622,13,5,4,3,True,False,NBA Finals
+2016-17,1610612761,Toronto Raptors,East,3,51,31,0.622,4,6,2,1,True,False,Conf Semifinals
+2016-17,1610612746,LA Clippers,West,4,51,31,0.622,3,4,1,0,True,False,First Round
+2016-17,1610612762,Utah Jazz,West,5,51,31,0.622,4,7,2,1,True,False,Conf Semifinals
+2016-17,1610612764,Washington Wizards,East,4,49,33,0.598,7,6,2,1,True,False,Conf Semifinals
+2016-17,1610612760,Oklahoma City Thunder,West,6,47,35,0.573,1,4,1,0,True,False,First Round
+2016-17,1610612737,Atlanta Hawks,East,5,43,39,0.524,2,4,1,0,True,False,First Round
+2016-17,1610612763,Memphis Grizzlies,West,7,43,39,0.524,2,4,1,0,True,False,First Round
+2016-17,1610612749,Milwaukee Bucks,East,6,42,40,0.512,2,4,1,0,True,False,First Round
+2016-17,1610612754,Indiana Pacers,East,7,42,40,0.512,0,4,1,0,True,False,First Round
+2016-17,1610612741,Chicago Bulls,East,8,41,41,0.5,2,4,1,0,True,False,First Round
+2016-17,1610612757,Portland Trail Blazers,West,8,41,41,0.5,0,4,1,0,True,False,First Round
+2016-17,1610612748,Miami Heat,East,9,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612743,Denver Nuggets,West,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612765,Detroit Pistons,East,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612766,Charlotte Hornets,East,11,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612740,New Orleans Pelicans,West,10,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612742,Dallas Mavericks,West,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612758,Sacramento Kings,West,12,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612752,New York Knicks,East,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612750,Minnesota Timberwolves,West,13,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612753,Orlando Magic,East,13,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612755,Philadelphia 76ers,East,14,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612747,Los Angeles Lakers,West,14,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612756,Phoenix Suns,West,15,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2016-17,1610612751,Brooklyn Nets,East,15,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612745,Houston Rockets,West,1,65,17,0.793,11,6,3,2,True,False,Conf Finals
+2017-18,1610612761,Toronto Raptors,East,1,59,23,0.72,4,6,2,1,True,False,Conf Semifinals
+2017-18,1610612744,Golden State Warriors,West,2,58,24,0.707,16,5,4,4,True,True,Champion
+2017-18,1610612738,Boston Celtics,East,2,55,27,0.671,11,8,3,2,True,False,Conf Finals
+2017-18,1610612755,Philadelphia 76ers,East,3,52,30,0.634,5,5,2,1,True,False,Conf Semifinals
+2017-18,1610612739,Cleveland Cavaliers,East,4,50,32,0.61,12,10,4,3,True,False,NBA Finals
+2017-18,1610612757,Portland Trail Blazers,West,3,49,33,0.598,0,4,1,0,True,False,First Round
+2017-18,1610612760,Oklahoma City Thunder,West,4,48,34,0.585,2,4,1,0,True,False,First Round
+2017-18,1610612754,Indiana Pacers,East,5,48,34,0.585,3,4,1,0,True,False,First Round
+2017-18,1610612762,Utah Jazz,West,5,48,34,0.585,5,6,2,1,True,False,Conf Semifinals
+2017-18,1610612740,New Orleans Pelicans,West,6,48,34,0.585,5,4,2,1,True,False,Conf Semifinals
+2017-18,1610612759,San Antonio Spurs,West,7,47,35,0.573,1,4,1,0,True,False,First Round
+2017-18,1610612750,Minnesota Timberwolves,West,8,47,35,0.573,1,4,1,0,True,False,First Round
+2017-18,1610612743,Denver Nuggets,West,9,46,36,0.561,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612748,Miami Heat,East,6,44,38,0.537,1,4,1,0,True,False,First Round
+2017-18,1610612749,Milwaukee Bucks,East,7,44,38,0.537,3,4,1,0,True,False,First Round
+2017-18,1610612764,Washington Wizards,East,8,43,39,0.524,2,4,1,0,True,False,First Round
+2017-18,1610612746,LA Clippers,West,10,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612765,Detroit Pistons,East,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612766,Charlotte Hornets,East,10,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612747,Los Angeles Lakers,West,11,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612752,New York Knicks,East,11,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612751,Brooklyn Nets,East,12,28,54,0.341,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612758,Sacramento Kings,West,12,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612741,Chicago Bulls,East,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612753,Orlando Magic,East,14,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612742,Dallas Mavericks,West,13,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612737,Atlanta Hawks,East,15,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612763,Memphis Grizzlies,West,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2017-18,1610612756,Phoenix Suns,West,15,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612749,Milwaukee Bucks,East,1,60,22,0.732,10,5,3,2,True,False,Conf Finals
+2018-19,1610612761,Toronto Raptors,East,2,58,24,0.707,16,8,4,4,True,True,Champion
+2018-19,1610612744,Golden State Warriors,West,1,57,25,0.695,14,8,4,3,True,False,NBA Finals
+2018-19,1610612743,Denver Nuggets,West,2,54,28,0.659,7,7,2,1,True,False,Conf Semifinals
+2018-19,1610612757,Portland Trail Blazers,West,3,53,29,0.646,8,8,3,2,True,False,Conf Finals
+2018-19,1610612745,Houston Rockets,West,4,53,29,0.646,6,5,2,1,True,False,Conf Semifinals
+2018-19,1610612755,Philadelphia 76ers,East,3,51,31,0.622,7,5,2,1,True,False,Conf Semifinals
+2018-19,1610612762,Utah Jazz,West,5,50,32,0.61,1,4,1,0,True,False,First Round
+2018-19,1610612738,Boston Celtics,East,4,49,33,0.598,5,4,2,1,True,False,Conf Semifinals
+2018-19,1610612760,Oklahoma City Thunder,West,6,49,33,0.598,1,4,1,0,True,False,First Round
+2018-19,1610612754,Indiana Pacers,East,5,48,34,0.585,0,4,1,0,True,False,First Round
+2018-19,1610612759,San Antonio Spurs,West,7,48,34,0.585,3,4,1,0,True,False,First Round
+2018-19,1610612746,LA Clippers,West,8,48,34,0.585,2,4,1,0,True,False,First Round
+2018-19,1610612751,Brooklyn Nets,East,6,42,40,0.512,1,4,1,0,True,False,First Round
+2018-19,1610612753,Orlando Magic,East,7,42,40,0.512,1,4,1,0,True,False,First Round
+2018-19,1610612765,Detroit Pistons,East,8,41,41,0.5,0,4,1,0,True,False,First Round
+2018-19,1610612758,Sacramento Kings,West,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612766,Charlotte Hornets,East,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612748,Miami Heat,East,10,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612747,Los Angeles Lakers,West,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612750,Minnesota Timberwolves,West,11,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612763,Memphis Grizzlies,West,12,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612740,New Orleans Pelicans,West,13,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612742,Dallas Mavericks,West,14,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612764,Washington Wizards,East,11,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612737,Atlanta Hawks,East,12,29,53,0.354,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612741,Chicago Bulls,East,13,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612739,Cleveland Cavaliers,East,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612756,Phoenix Suns,West,15,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2018-19,1610612752,New York Knicks,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612749,Milwaukee Bucks,East,1,56,17,0.767,5,5,2,1,True,False,Conf Semifinals
+2019-20,1610612761,Toronto Raptors,East,2,53,19,0.736,7,4,2,1,True,False,Conf Semifinals
+2019-20,1610612747,Los Angeles Lakers,West,1,52,19,0.732,16,5,4,4,True,True,Champion
+2019-20,1610612746,LA Clippers,West,2,49,23,0.681,7,6,2,1,True,False,Conf Semifinals
+2019-20,1610612738,Boston Celtics,East,3,48,24,0.667,10,7,3,2,True,False,Conf Finals
+2019-20,1610612743,Denver Nuggets,West,3,46,27,0.63,9,10,3,2,True,False,Conf Finals
+2019-20,1610612754,Indiana Pacers,East,4,45,28,0.616,0,4,1,0,True,False,First Round
+2019-20,1610612745,Houston Rockets,West,4,44,28,0.611,5,7,2,1,True,False,Conf Semifinals
+2019-20,1610612760,Oklahoma City Thunder,West,5,44,28,0.611,3,4,1,0,True,False,First Round
+2019-20,1610612762,Utah Jazz,West,6,44,28,0.611,3,4,1,0,True,False,First Round
+2019-20,1610612748,Miami Heat,East,5,44,29,0.603,14,7,4,3,True,False,NBA Finals
+2019-20,1610612755,Philadelphia 76ers,East,6,43,30,0.589,0,4,1,0,True,False,First Round
+2019-20,1610612742,Dallas Mavericks,West,7,43,32,0.573,2,4,1,0,True,False,First Round
+2019-20,1610612751,Brooklyn Nets,East,7,35,37,0.486,0,4,1,0,True,False,First Round
+2019-20,1610612757,Portland Trail Blazers,West,8,35,39,0.473,1,4,1,0,True,False,First Round
+2019-20,1610612763,Memphis Grizzlies,West,9,34,39,0.466,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612756,Phoenix Suns,West,10,34,39,0.466,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612753,Orlando Magic,East,8,33,40,0.452,1,4,1,0,True,False,First Round
+2019-20,1610612759,San Antonio Spurs,West,11,32,39,0.451,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612758,Sacramento Kings,West,12,31,41,0.431,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612740,New Orleans Pelicans,West,13,30,42,0.417,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612766,Charlotte Hornets,East,10,23,42,0.354,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612764,Washington Wizards,East,9,25,47,0.347,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612741,Chicago Bulls,East,11,22,43,0.338,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612752,New York Knicks,East,12,21,45,0.318,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612765,Detroit Pistons,East,13,20,46,0.303,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612737,Atlanta Hawks,East,14,20,47,0.299,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612750,Minnesota Timberwolves,West,14,19,45,0.297,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612739,Cleveland Cavaliers,East,15,19,46,0.292,0,0,0,0,False,False,Missed playoffs
+2019-20,1610612744,Golden State Warriors,West,15,15,50,0.231,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612762,Utah Jazz,West,1,52,20,0.722,6,5,2,1,True,False,Conf Semifinals
+2020-21,1610612756,Phoenix Suns,West,2,51,21,0.708,14,8,4,3,True,False,NBA Finals
+2020-21,1610612755,Philadelphia 76ers,East,1,49,23,0.681,7,5,2,1,True,False,Conf Semifinals
+2020-21,1610612751,Brooklyn Nets,East,2,48,24,0.667,7,5,2,1,True,False,Conf Semifinals
+2020-21,1610612743,Denver Nuggets,West,3,47,25,0.653,4,6,2,1,True,False,Conf Semifinals
+2020-21,1610612746,LA Clippers,West,4,47,25,0.653,10,9,3,2,True,False,Conf Finals
+2020-21,1610612749,Milwaukee Bucks,East,3,46,26,0.639,16,7,4,4,True,True,Champion
+2020-21,1610612742,Dallas Mavericks,West,5,42,30,0.583,3,4,1,0,True,False,First Round
+2020-21,1610612757,Portland Trail Blazers,West,6,42,30,0.583,2,4,1,0,True,False,First Round
+2020-21,1610612747,Los Angeles Lakers,West,7,42,30,0.583,2,4,1,0,True,False,First Round
+2020-21,1610612752,New York Knicks,East,4,41,31,0.569,1,4,1,0,True,False,First Round
+2020-21,1610612737,Atlanta Hawks,East,5,41,31,0.569,10,8,3,2,True,False,Conf Finals
+2020-21,1610612748,Miami Heat,East,6,40,32,0.556,0,4,1,0,True,False,First Round
+2020-21,1610612744,Golden State Warriors,West,9,39,33,0.542,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612763,Memphis Grizzlies,West,8,38,34,0.528,1,4,1,0,True,False,First Round
+2020-21,1610612738,Boston Celtics,East,7,36,36,0.5,1,4,1,0,True,False,First Round
+2020-21,1610612764,Washington Wizards,East,8,34,38,0.472,1,4,1,0,True,False,First Round
+2020-21,1610612754,Indiana Pacers,East,9,34,38,0.472,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612759,San Antonio Spurs,West,10,33,39,0.458,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612766,Charlotte Hornets,East,10,33,39,0.458,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612740,New Orleans Pelicans,West,11,31,41,0.431,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612741,Chicago Bulls,East,11,31,41,0.431,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612758,Sacramento Kings,West,12,31,41,0.431,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612761,Toronto Raptors,East,12,27,45,0.375,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612750,Minnesota Timberwolves,West,13,23,49,0.319,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612739,Cleveland Cavaliers,East,13,22,50,0.306,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612760,Oklahoma City Thunder,West,14,22,50,0.306,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612753,Orlando Magic,East,14,21,51,0.292,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612765,Detroit Pistons,East,15,20,52,0.278,0,0,0,0,False,False,Missed playoffs
+2020-21,1610612745,Houston Rockets,West,15,17,55,0.236,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612756,Phoenix Suns,West,1,64,18,0.78,7,6,2,1,True,False,Conf Semifinals
+2021-22,1610612763,Memphis Grizzlies,West,2,56,26,0.683,6,6,2,1,True,False,Conf Semifinals
+2021-22,1610612748,Miami Heat,East,1,53,29,0.646,11,7,3,2,True,False,Conf Finals
+2021-22,1610612744,Golden State Warriors,West,3,53,29,0.646,16,6,4,4,True,True,Champion
+2021-22,1610612742,Dallas Mavericks,West,4,52,30,0.634,9,9,3,2,True,False,Conf Finals
+2021-22,1610612738,Boston Celtics,East,2,51,31,0.622,14,10,4,3,True,False,NBA Finals
+2021-22,1610612749,Milwaukee Bucks,East,3,51,31,0.622,7,5,2,1,True,False,Conf Semifinals
+2021-22,1610612755,Philadelphia 76ers,East,4,51,31,0.622,6,6,2,1,True,False,Conf Semifinals
+2021-22,1610612762,Utah Jazz,West,5,49,33,0.598,2,4,1,0,True,False,First Round
+2021-22,1610612761,Toronto Raptors,East,5,48,34,0.585,2,4,1,0,True,False,First Round
+2021-22,1610612743,Denver Nuggets,West,6,48,34,0.585,1,4,1,0,True,False,First Round
+2021-22,1610612741,Chicago Bulls,East,6,46,36,0.561,1,4,1,0,True,False,First Round
+2021-22,1610612750,Minnesota Timberwolves,West,7,46,36,0.561,2,4,1,0,True,False,First Round
+2021-22,1610612751,Brooklyn Nets,East,7,44,38,0.537,0,4,1,0,True,False,First Round
+2021-22,1610612739,Cleveland Cavaliers,East,8,44,38,0.537,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612737,Atlanta Hawks,East,9,43,39,0.524,1,4,1,0,True,False,First Round
+2021-22,1610612766,Charlotte Hornets,East,10,43,39,0.524,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612746,LA Clippers,West,8,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612752,New York Knicks,East,11,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612740,New Orleans Pelicans,West,9,36,46,0.439,2,4,1,0,True,False,First Round
+2021-22,1610612764,Washington Wizards,East,12,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612759,San Antonio Spurs,West,10,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612747,Los Angeles Lakers,West,11,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612758,Sacramento Kings,West,12,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612757,Portland Trail Blazers,West,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612754,Indiana Pacers,East,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612760,Oklahoma City Thunder,West,14,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612765,Detroit Pistons,East,14,23,59,0.28,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612753,Orlando Magic,East,15,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2021-22,1610612745,Houston Rockets,West,15,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612749,Milwaukee Bucks,East,1,58,24,0.707,1,4,1,0,True,False,First Round
+2022-23,1610612738,Boston Celtics,East,2,57,25,0.695,11,9,3,2,True,False,Conf Finals
+2022-23,1610612755,Philadelphia 76ers,East,3,54,28,0.659,7,4,2,1,True,False,Conf Semifinals
+2022-23,1610612743,Denver Nuggets,West,1,53,29,0.646,16,4,4,4,True,True,Champion
+2022-23,1610612763,Memphis Grizzlies,West,2,51,31,0.622,2,4,1,0,True,False,First Round
+2022-23,1610612739,Cleveland Cavaliers,East,4,51,31,0.622,1,4,1,0,True,False,First Round
+2022-23,1610612758,Sacramento Kings,West,3,48,34,0.585,3,4,1,0,True,False,First Round
+2022-23,1610612752,New York Knicks,East,5,47,35,0.573,6,5,2,1,True,False,Conf Semifinals
+2022-23,1610612756,Phoenix Suns,West,4,45,37,0.549,6,5,2,1,True,False,Conf Semifinals
+2022-23,1610612751,Brooklyn Nets,East,6,45,37,0.549,0,4,1,0,True,False,First Round
+2022-23,1610612746,LA Clippers,West,5,44,38,0.537,1,4,1,0,True,False,First Round
+2022-23,1610612744,Golden State Warriors,West,6,44,38,0.537,6,7,2,1,True,False,Conf Semifinals
+2022-23,1610612748,Miami Heat,East,7,44,38,0.537,13,10,4,3,True,False,NBA Finals
+2022-23,1610612747,Los Angeles Lakers,West,7,43,39,0.524,8,8,3,2,True,False,Conf Finals
+2022-23,1610612750,Minnesota Timberwolves,West,8,42,40,0.512,1,4,1,0,True,False,First Round
+2022-23,1610612740,New Orleans Pelicans,West,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612737,Atlanta Hawks,East,8,41,41,0.5,2,4,1,0,True,False,First Round
+2022-23,1610612761,Toronto Raptors,East,9,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612741,Chicago Bulls,East,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612760,Oklahoma City Thunder,West,10,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612742,Dallas Mavericks,West,11,38,44,0.463,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612762,Utah Jazz,West,12,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612754,Indiana Pacers,East,11,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612764,Washington Wizards,East,12,35,47,0.427,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612753,Orlando Magic,East,13,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612757,Portland Trail Blazers,West,13,33,49,0.402,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612766,Charlotte Hornets,East,14,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612745,Houston Rockets,West,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612759,San Antonio Spurs,West,15,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2022-23,1610612765,Detroit Pistons,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612738,Boston Celtics,East,1,64,18,0.78,16,3,4,4,True,True,Champion
+2023-24,1610612760,Oklahoma City Thunder,West,1,57,25,0.695,6,4,2,1,True,False,Conf Semifinals
+2023-24,1610612743,Denver Nuggets,West,2,57,25,0.695,7,5,2,1,True,False,Conf Semifinals
+2023-24,1610612750,Minnesota Timberwolves,West,3,56,26,0.683,9,7,3,2,True,False,Conf Finals
+2023-24,1610612746,LA Clippers,West,4,51,31,0.622,2,4,1,0,True,False,First Round
+2023-24,1610612752,New York Knicks,East,2,50,32,0.61,7,6,2,1,True,False,Conf Semifinals
+2023-24,1610612742,Dallas Mavericks,West,5,50,32,0.61,13,9,4,3,True,False,NBA Finals
+2023-24,1610612749,Milwaukee Bucks,East,3,49,33,0.598,2,4,1,0,True,False,First Round
+2023-24,1610612756,Phoenix Suns,West,6,49,33,0.598,0,4,1,0,True,False,First Round
+2023-24,1610612740,New Orleans Pelicans,West,7,49,33,0.598,0,4,1,0,True,False,First Round
+2023-24,1610612739,Cleveland Cavaliers,East,4,48,34,0.585,5,7,2,1,True,False,Conf Semifinals
+2023-24,1610612753,Orlando Magic,East,5,47,35,0.573,3,4,1,0,True,False,First Round
+2023-24,1610612754,Indiana Pacers,East,6,47,35,0.573,8,9,3,2,True,False,Conf Finals
+2023-24,1610612755,Philadelphia 76ers,East,7,47,35,0.573,2,4,1,0,True,False,First Round
+2023-24,1610612747,Los Angeles Lakers,West,8,47,35,0.573,1,4,1,0,True,False,First Round
+2023-24,1610612748,Miami Heat,East,8,46,36,0.561,1,4,1,0,True,False,First Round
+2023-24,1610612758,Sacramento Kings,West,9,46,36,0.561,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612744,Golden State Warriors,West,10,46,36,0.561,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612745,Houston Rockets,West,11,41,41,0.5,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612741,Chicago Bulls,East,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612737,Atlanta Hawks,East,10,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612751,Brooklyn Nets,East,11,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612762,Utah Jazz,West,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612763,Memphis Grizzlies,West,13,27,55,0.329,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612761,Toronto Raptors,East,12,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612759,San Antonio Spurs,West,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612766,Charlotte Hornets,East,13,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612757,Portland Trail Blazers,West,15,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612764,Washington Wizards,East,14,15,67,0.183,0,0,0,0,False,False,Missed playoffs
+2023-24,1610612765,Detroit Pistons,East,15,14,68,0.171,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612760,Oklahoma City Thunder,West,1,68,14,0.829,16,7,4,4,True,True,Champion
+2024-25,1610612739,Cleveland Cavaliers,East,1,64,18,0.78,5,4,2,1,True,False,Conf Semifinals
+2024-25,1610612738,Boston Celtics,East,2,61,21,0.744,6,5,2,1,True,False,Conf Semifinals
+2024-25,1610612745,Houston Rockets,West,2,52,30,0.634,3,4,1,0,True,False,First Round
+2024-25,1610612752,New York Knicks,East,3,51,31,0.622,10,8,3,2,True,False,Conf Finals
+2024-25,1610612747,Los Angeles Lakers,West,3,50,32,0.61,1,4,1,0,True,False,First Round
+2024-25,1610612743,Denver Nuggets,West,4,50,32,0.61,7,7,2,1,True,False,Conf Semifinals
+2024-25,1610612754,Indiana Pacers,East,4,50,32,0.61,15,8,4,3,True,False,NBA Finals
+2024-25,1610612746,LA Clippers,West,5,50,32,0.61,3,4,1,0,True,False,First Round
+2024-25,1610612750,Minnesota Timberwolves,West,6,49,33,0.598,9,6,3,2,True,False,Conf Finals
+2024-25,1610612749,Milwaukee Bucks,East,5,48,34,0.585,1,4,1,0,True,False,First Round
+2024-25,1610612744,Golden State Warriors,West,7,48,34,0.585,5,7,2,1,True,False,Conf Semifinals
+2024-25,1610612763,Memphis Grizzlies,West,8,48,34,0.585,0,4,1,0,True,False,First Round
+2024-25,1610612765,Detroit Pistons,East,6,44,38,0.537,2,4,1,0,True,False,First Round
+2024-25,1610612753,Orlando Magic,East,7,41,41,0.5,1,4,1,0,True,False,First Round
+2024-25,1610612737,Atlanta Hawks,East,8,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612758,Sacramento Kings,West,9,40,42,0.488,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612741,Chicago Bulls,East,9,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612742,Dallas Mavericks,West,10,39,43,0.476,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612748,Miami Heat,East,10,37,45,0.451,0,4,1,0,True,False,First Round
+2024-25,1610612756,Phoenix Suns,West,11,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612757,Portland Trail Blazers,West,12,36,46,0.439,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612759,San Antonio Spurs,West,13,34,48,0.415,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612761,Toronto Raptors,East,11,30,52,0.366,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612751,Brooklyn Nets,East,12,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612755,Philadelphia 76ers,East,13,24,58,0.293,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612740,New Orleans Pelicans,West,14,21,61,0.256,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612766,Charlotte Hornets,East,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612764,Washington Wizards,East,15,18,64,0.22,0,0,0,0,False,False,Missed playoffs
+2024-25,1610612762,Utah Jazz,West,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612760,Oklahoma City Thunder,West,1,64,18,0.78,11,4,3,2,True,False,Conf Finals
+2025-26,1610612759,San Antonio Spurs,West,2,62,20,0.756,13,10,4,3,True,False,NBA Finals
+2025-26,1610612765,Detroit Pistons,East,1,60,22,0.732,7,7,2,1,True,False,Conf Semifinals
+2025-26,1610612738,Boston Celtics,East,2,56,26,0.683,3,4,1,0,True,False,First Round
+2025-26,1610612743,Denver Nuggets,West,3,54,28,0.659,2,4,1,0,True,False,First Round
+2025-26,1610612752,New York Knicks,East,3,53,29,0.646,16,3,4,4,True,True,Champion
+2025-26,1610612747,Los Angeles Lakers,West,4,53,29,0.646,4,6,2,1,True,False,Conf Semifinals
+2025-26,1610612739,Cleveland Cavaliers,East,4,52,30,0.634,8,10,3,2,True,False,Conf Finals
+2025-26,1610612745,Houston Rockets,West,5,52,30,0.634,2,4,1,0,True,False,First Round
+2025-26,1610612750,Minnesota Timberwolves,West,6,49,33,0.598,6,6,2,1,True,False,Conf Semifinals
+2025-26,1610612761,Toronto Raptors,East,5,46,36,0.561,3,4,1,0,True,False,First Round
+2025-26,1610612737,Atlanta Hawks,East,6,46,36,0.561,2,4,1,0,True,False,First Round
+2025-26,1610612755,Philadelphia 76ers,East,7,45,37,0.549,4,7,2,1,True,False,Conf Semifinals
+2025-26,1610612756,Phoenix Suns,West,7,45,37,0.549,0,4,1,0,True,False,First Round
+2025-26,1610612753,Orlando Magic,East,8,45,37,0.549,3,4,1,0,True,False,First Round
+2025-26,1610612766,Charlotte Hornets,East,9,44,38,0.537,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612748,Miami Heat,East,10,43,39,0.524,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612757,Portland Trail Blazers,West,8,42,40,0.512,1,4,1,0,True,False,First Round
+2025-26,1610612746,LA Clippers,West,9,42,40,0.512,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612744,Golden State Warriors,West,10,37,45,0.451,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612749,Milwaukee Bucks,East,11,32,50,0.39,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612741,Chicago Bulls,East,12,31,51,0.378,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612740,New Orleans Pelicans,West,11,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612742,Dallas Mavericks,West,12,26,56,0.317,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612763,Memphis Grizzlies,West,13,25,57,0.305,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612758,Sacramento Kings,West,14,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612762,Utah Jazz,West,15,22,60,0.268,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612751,Brooklyn Nets,East,13,20,62,0.244,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612754,Indiana Pacers,East,14,19,63,0.232,0,0,0,0,False,False,Missed playoffs
+2025-26,1610612764,Washington Wizards,East,15,17,65,0.207,0,0,0,0,False,False,Missed playoffs

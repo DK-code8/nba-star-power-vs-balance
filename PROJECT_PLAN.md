@@ -1,7 +1,7 @@
 # Project Master Plan: Does Star Power or Balance Win Championships?
 
 ## 1. Elevator Pitch
-An end-to-end data project analyzing 40 years of NBA team-seasons to answer a question anyone can understand: **does stacking a roster with elite scorers predict team success, or does balanced scoring across the roster matter more?** The project combines SQL, a real ETL pipeline, statistical modeling, and an interactive dashboard — built to demonstrate a full data skillset (analyst + scientist + engineer), not just a single notebook.
+An end-to-end data project analyzing 30 seasons of NBA team-seasons (1996-97 onward) to answer a question anyone can understand: **does stacking a roster with elite scorers predict team success, or does balanced scoring across the roster matter more?** The project combines SQL, a real ETL pipeline, statistical modeling, and an interactive dashboard — built to demonstrate a full data skillset (analyst + scientist + engineer), not just a single notebook.
 
 ---
 
@@ -11,7 +11,7 @@ An end-to-end data project analyzing 40 years of NBA team-seasons to answer a qu
 
 ### Key Definitions (locked in)
 - **League:** NBA
-- **Time range:** Last 40 seasons (verify data completeness from ~1986 onward before finalizing)
+- **Time range:** 1996-97 to the last completed season (30 seasons as of 2025-26). stats.nba.com has no player stats before 1996-97, so earlier seasons would need scraping basketball-reference — not worth it for the extra data. Optional robustness check: rerun the model on 2004-05+ only (after hand-checking was removed) to see if the answer changes by era.
 - **"Elite scorer":** A player who ranked in the top 5 / top 10 / top 15 in the league in points-per-game that specific season (all three thresholds will be tested — see Section 5)
 - **"On the roster":** Played 50+ games for the team that season (filters out injuries, trades, garbage-time call-ups)
 - **Scoring balance:** Standard deviation of PPG among a team's top 5–6 scorers (low = balanced, high = one player carrying the team)
@@ -38,7 +38,7 @@ Rather than a coarse "did they win the championship" flag, every team-season get
 
 ## 4. Data & Schema
 
-### Data needed (per season, going back ~40 years):
+### Data needed (per season, from 1996-97 onward):
 - Team rosters with games-played per player
 - Player points-per-game (to rank league-wide each season)
 - Team win/loss records
@@ -49,7 +49,7 @@ Rather than a coarse "did they win the championship" flag, every team-season get
 - **NBA Stats API** — deeper historical data
 - **basketball-reference.com** — most complete historical coverage; may require scraping if no API access
 
-*(Action item: check actual coverage/completeness of whichever source you pick before committing to the full 40-year range.)*
+*(Resolved: verified via nba_api — team standings and playoff games are complete back to 1985-86, but player stats only start in 1996-97, which sets the start of the range.)*
 
 ### Proposed SQL schema (simplified)
 ```
@@ -65,12 +65,34 @@ team_season_features (team_id, season, count_top5_scorers, count_top10_scorers,
 
 ## 5. Modeling Approach
 
-1. **Build the feature table** — one row per team-season, with the elite-scorer counts (calculated three ways: top-5, top-10, top-15) and scoring standard deviation.
-2. **Run linear regression** three times, swapping only the elite-scorer-count definition each time, predicting Season Success Score.
-3. **Compare model fit via R²** across the three versions — whichever cutoff explains the most variance is your empirical answer to "how elite does a scorer need to be for stacking to matter?"
-4. **Validate on a holdout set** — hold back a subset of seasons/teams the model never trains on, to confirm the winning cutoff isn't just overfitting.
-5. **Note the correlation caveat** — elite-scorer-count and scoring std-dev will likely correlate with each other mechanically; check this and mention it as a known limitation in the write-up.
-6. **Apply the best model to the current (2026–27) season** using this year's rosters to generate predicted championship-contention scores for every team.
+### Why the naive comparison isn't enough
+A first look shows champions have far more elite scorers (77% had a top-10 scorer vs 30% of other teams) and *less* balanced scoring (std dev 6.2 vs 4.5). But two things blur that picture:
+- **The two measures are linked by construction** — a team with a top-5 scorer automatically has a wide scoring spread.
+- **Both track overall talent** — good teams have good players, and good players score. Comparing a contender to a lottery team mostly measures talent, not how talent is distributed.
+
+So the core question is sharpened to: **among teams with similar total scoring talent, does concentrating scoring in stars beat spreading it?**
+
+### Questions to answer
+1. **Descriptive:** how do champions and contenders differ from the rest of the league?
+2. **Core:** holding total talent constant, is star concentration or balance associated with more success?
+3. **Playoffs vs regular season:** do stars matter more in the playoffs (shorter rotations, stars play more minutes)?
+
+### Phases
+1. **Descriptive analysis** — champions vs the field; average success score by number of elite scorers (0 / 1 / 2 / 3+) to spot diminishing returns; scoring balance vs success; how all of it changed by era.
+2. **Correlation check** — measure how strongly elite-scorer counts, balance and total talent move together before modelling (very high correlation = model them separately).
+3. **Regression models** predicting the Season Success Score from elite-scorer count + scoring balance + **a total-talent control** (combined PPG of the top 5 roster scorers). Run three times (top-5 / top-10 / top-15 cutoff); the cutoff that predicts unseen seasons best is the answer to "how elite does a scorer need to be?"
+4. **Split outcome** — rerun with regular-season win% and with playoff series won (playoff teams only) as separate outcomes, to answer question 3.
+5. **Robustness checks** — 2004-05 onward only; top-6 instead of top-5 balance; different playoff-bonus weights; excluding the 6 team-seasons with fewer than 5 roster players. The answer is only trusted if it holds in all of them.
+6. **Apply the best model to the current (2026–27) season** for championship-contention scores.
+
+### Method choices
+- **Era adjustment:** scoring rose over time (average team's top scorer: 21.0 ppg in 1996–2004 vs 23.4 in 2015–26), so PPG-based features are standardized within each season. Elite-scorer ranks are already relative and need no adjustment.
+- **Elite-scorer count as categories** (0 / 1 / 2 / 3+), not a straight line, so diminishing returns or "superteam" effects can show.
+- **Validate by season, not by random rows** — teams in the same season aren't independent (one team's win is another's loss), so whole seasons are held out.
+- **Compare models on out-of-sample error**, not only in-sample R², since differences between cutoffs may be small.
+
+### Caveat for the write-up
+This is observational data: results show association, not cause. Some effects can run backwards — a star on a bad team can pile up points because someone has to take the shots, and on great teams starters sit out blowouts, which lowers their PPG.
 
 ---
 
@@ -81,7 +103,8 @@ team_season_features (team_id, season, count_top5_scorers, count_top10_scorers,
 | Data pipeline / ETL | Python (requests, pandas) |
 | Storage | PostgreSQL or SQLite |
 | Analysis / querying | SQL |
-| Modeling | Python, scikit-learn (linear regression) |
+| Exploration | Jupyter notebooks, matplotlib |
+| Modeling | Python, scikit-learn / statsmodels (linear regression) |
 | Visualization / BI | Power BI |
 | Interactive demo | Streamlit |
 | Version control / hosting | GitHub |
@@ -91,10 +114,10 @@ team_season_features (team_id, season, count_top5_scorers, count_top10_scorers,
 ## 7. Build Sequence
 
 1. **Define & lock scope** — done (this document)
-2. **Source and pull historical data** into a database via a Python ETL script
-3. **Build the feature table** in SQL (elite-scorer counts x3, scoring std-dev, success score)
-4. **Exploratory analysis** — answer the "big question" directly with simple SQL queries and a chart (e.g., avg. elite-scorer count of champions vs. non-champions)
-5. **Build & compare the three regression models**, validate on holdout data
+2. **Source and pull historical data** into a database via a Python ETL script — done
+3. **Build the feature table** in SQL (elite-scorer counts x3, scoring std-dev, success score) — done
+4. **Exploratory analysis** — done (notebooks/01) — answer the "big question" directly with simple SQL queries and a chart (e.g., avg. elite-scorer count of champions vs. non-champions)
+5. **Build & compare the three regression models**, validate on holdout data — done (notebooks/02; defense added as a control, plus two alternative star definitions)
 6. **Apply best model to current season** for championship-odds predictions
 7. **Build the Power BI dashboard** — headline story + team comparisons + this year's predictions
 8. **Deploy a Streamlit app** — pick a team, see historical trends and this year's predicted odds
@@ -112,6 +135,6 @@ team_season_features (team_id, season, count_top5_scorers, count_top10_scorers,
 ---
 
 ## 9. Open Items to Resolve As You Build
-- Confirm data source has full, reliable coverage back 40 years
+- ~~Confirm data source has full, reliable coverage back 40 years~~ — resolved: using 1996-97 onward (see Section 2)
 - Finalize exact playoff-bonus point values once real score distributions are visible
 - Decide whether to include additional context features later (e.g., total team payroll, if pursuing a stretch goal)

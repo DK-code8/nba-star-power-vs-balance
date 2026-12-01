@@ -10,6 +10,10 @@ venv/
 
 # Data (re-pulled from the API)
 data/raw/
+# Database is rebuilt by build_database.py
+data/*.db
+# Fallback copies saved when a CSV was open in Excel
+data/*_[0-9]*_[0-9]*.csv
 
 # OS junk
 .DS_Store

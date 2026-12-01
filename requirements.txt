@@ -1,3 +1,5 @@
 nba_api==1.11.4
 pandas
 jupyter==1.1.1
+matplotlib
+statsmodels
