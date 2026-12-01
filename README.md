@@ -32,16 +32,19 @@ Key tables in `data/nba.db`:
 |---|---|---|
 | 1. Descriptive analysis | [`notebooks/01_descriptive_analysis.ipynb`](notebooks/01_descriptive_analysis.ipynb) | Done |
 | 2. Regression models | [`notebooks/02_regression_models.ipynb`](notebooks/02_regression_models.ipynb) | Done |
-| 3. Robustness checks | — | Next |
+| 3. Robustness checks | [`notebooks/03_robustness_checks.ipynb`](notebooks/03_robustness_checks.ipynb) | Done |
+| 4. Current-season predictions | — | Next |
 
 Charts are saved to `figures/`.
 
-### Findings so far
+### Findings
 At the same total scoring talent and the same defense, across 892 team-seasons:
-- **Star power beats balance.** More concentrated scoring went with more success in every model; balance never helped.
-- **One top-10 scorer** adds about +0.09 to the Season Success Score (about 7 wins' worth); **two** add about +0.29.
-- **The advantage is mostly a playoff effect:** stars add ~2 regular-season wins, but at the same regular-season
-  record, teams with two top-10 scorers won about one more playoff series.
+- **Star power beats balance.** More concentrated scoring went with more success in every model and every robustness check; balance never helped.
+- **One top-10 scorer** adds about +0.08 to the Season Success Score (about 7 wins' worth), and holds up under every check.
+- **The advantage is mostly a playoff effect:** a top-10 scorer adds ~2 regular-season wins, but at the same regular-season
+  record goes with about 0.3 more playoff series won.
+- **Two top-10 scorers looked even better (+0.29), but that's driven by three franchises.** The Lakers, Heat and Warriors duos
+  won 6 titles; the other 10 two-star teams won none. A second top scorer is not a reliable formula on its own.
 - **Defense is the biggest single factor**, which explains how balanced teams like the Spurs won titles.
 
 ![Stars barely move the regular season, but they win playoff series](figures/02_regular_vs_playoffs.png)

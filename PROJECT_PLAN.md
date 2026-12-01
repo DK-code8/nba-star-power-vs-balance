@@ -118,6 +118,7 @@ This is observational data: results show association, not cause. Some effects ca
 3. **Build the feature table** in SQL (elite-scorer counts x3, scoring std-dev, success score) — done
 4. **Exploratory analysis** — done (notebooks/01) — answer the "big question" directly with simple SQL queries and a chart (e.g., avg. elite-scorer count of champions vs. non-champions)
 5. **Build & compare the three regression models**, validate on holdout data — done (notebooks/02; defense added as a control, plus two alternative star definitions)
+   - Robustness checks — done (notebooks/03): all results hold except the two-star effect, which depends on the Lakers, Heat and Warriors
 6. **Apply best model to current season** for championship-odds predictions
 7. **Build the Power BI dashboard** — headline story + team comparisons + this year's predictions
 8. **Deploy a Streamlit app** — pick a team, see historical trends and this year's predicted odds
