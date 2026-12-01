@@ -1,6 +1,11 @@
 -- Base tables, loaded from the CSVs in data/ by build_database.py.
 -- Derived tables (scoring ranks, team features) are built from these in features.sql.
 
+DROP TABLE IF EXISTS snapshot_team_features;
+DROP TABLE IF EXISTS snapshot_player_stats;
+DROP TABLE IF EXISTS snapshot_lengths;
+DROP TABLE IF EXISTS snapshot_player_team;
+DROP TABLE IF EXISTS snapshot_team_stats;
 DROP TABLE IF EXISTS team_season_features;
 DROP TABLE IF EXISTS player_season_stats;
 DROP TABLE IF EXISTS season_lengths;
@@ -47,6 +52,9 @@ CREATE TABLE team_season_defense (
     season      TEXT    NOT NULL,
     team_id     INTEGER NOT NULL REFERENCES teams (team_id),
     def_rating  REAL    NOT NULL,   -- points allowed per 100 possessions, regular season (lower = better)
+    def_rating_source   TEXT NOT NULL,  -- 'official' (1996-97 on) or 'box score estimate' (earlier)
+    def_rating_official REAL,           -- stats.nba.com's rating; NULL before 1996-97
+    def_rating_estimate REAL NOT NULL,  -- computed from team box scores, every season
     PRIMARY KEY (season, team_id)
 );
 
@@ -60,5 +68,31 @@ CREATE TABLE player_team_seasons (
     games_played        INTEGER NOT NULL,
     points              INTEGER NOT NULL,
     ppg                 REAL    NOT NULL,       -- points per game for this team
+    PRIMARY KEY (season, player_id, team_id)
+);
+
+-- Early-season snapshots (source: fetch_snapshots.py): every season cut at the same share of its
+-- schedule that the current season has played. Includes the current, unfinished season.
+CREATE TABLE snapshot_team_stats (
+    season          TEXT    NOT NULL,
+    snapshot_date   TEXT    NOT NULL,   -- last game date included
+    team_id         INTEGER NOT NULL REFERENCES teams (team_id),
+    team_name       TEXT    NOT NULL,
+    games           INTEGER NOT NULL,
+    wins            INTEGER NOT NULL,
+    losses          INTEGER NOT NULL,
+    win_pct         REAL    NOT NULL,
+    def_rating      REAL    NOT NULL,   -- up to the snapshot date
+    PRIMARY KEY (season, team_id)
+);
+
+CREATE TABLE snapshot_player_team (
+    season          TEXT    NOT NULL,
+    player_id       INTEGER NOT NULL,   -- current-season rookies aren't in players, so no foreign key
+    player_name     TEXT    NOT NULL,
+    team_id         INTEGER NOT NULL REFERENCES teams (team_id),
+    games_played    INTEGER NOT NULL,
+    points          INTEGER NOT NULL,
+    ppg             REAL    NOT NULL,
     PRIMARY KEY (season, player_id, team_id)
 );

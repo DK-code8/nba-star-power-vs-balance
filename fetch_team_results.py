@@ -1,10 +1,11 @@
 """
-Pulls team results for every completed NBA season from 1996-97 onwards via nba_api:
+Pulls team results for every completed NBA season from 1983-84 onwards via nba_api:
   - regular season record (wins, losses, win%, conference seed) from LeagueStandingsV3
   - playoff results (games won/lost, round reached, series won, champion) from LeagueGameFinder
 
-1996-97 is the first season stats.nba.com has player stats for, which the
-elite-scorer analysis needs, so team results start there too.
+1983-84 is the first season with today's 16-team playoff format, so every season in the range
+has the same number of playoff rounds. The main analysis (notebooks 01-04) uses 1996-97 onward;
+1983-84 to 1995-96 is the earlier era used to replicate it (notebook 05).
 
 Output: data/team_season_results.csv - one row per team per season
 (matches the team_season_results table in PROJECT_PLAN.md).
@@ -18,7 +19,7 @@ import pandas as pd
 import requests
 from nba_api.stats.endpoints import leaguegamefinder, leaguestandingsv3
 
-FIRST_SEASON_START_YEAR = 1996
+FIRST_SEASON_START_YEAR = 1983
 OUTPUT_FILE = Path(__file__).parent / "data" / "team_season_results.csv"
 SECONDS_BETWEEN_CALLS = 1.5  # be polite to stats.nba.com
 MAX_ATTEMPTS = 3

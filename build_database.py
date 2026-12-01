@@ -2,9 +2,11 @@
 Builds the SQLite database data/nba.db from the CSVs made by the fetch scripts:
   1. creates the base tables (sql/schema.sql) and loads the CSVs into them
   2. builds the derived tables - scoring ranks and team features (sql/features.sql)
+  3. builds the same features for the early-season snapshots (sql/snapshot_features.sql)
 
 Safe to re-run: every run rebuilds the database from scratch.
-Run the fetch scripts first:  fetch_team_results.py, fetch_player_stats.py
+Run the fetch scripts first:  fetch_team_results.py, fetch_player_stats.py, fetch_team_defense.py,
+fetch_snapshots.py
 """
 
 import sqlite3
@@ -42,10 +44,14 @@ def latest_names(df: pd.DataFrame, id_col: str, name_col: str) -> pd.DataFrame:
 def main():
     team_file, player_file = input_csv("team_season_results"), input_csv("player_team_seasons")
     defense_file = input_csv("team_season_defense")
-    print(f"Loading {team_file.name}, {player_file.name} and {defense_file.name}")
+    snapshot_team_file, snapshot_player_file = input_csv("snapshot_team_stats"), input_csv("snapshot_player_team")
+    print(f"Loading {team_file.name}, {player_file.name}, {defense_file.name}, "
+          f"{snapshot_team_file.name} and {snapshot_player_file.name}")
     team_results = pd.read_csv(team_file)
     player_teams = pd.read_csv(player_file)
     team_defense = pd.read_csv(defense_file)
+    snapshot_teams = pd.read_csv(snapshot_team_file)
+    snapshot_players = pd.read_csv(snapshot_player_file)
 
     with closing(sqlite3.connect(DB_FILE)) as conn:
         conn.executescript((SQL_DIR / "schema.sql").read_text(encoding="utf-8"))
@@ -56,12 +62,17 @@ def main():
         team_defense.to_sql('team_season_defense', conn, if_exists='append', index=False)
         player_teams.drop(columns='player_name').to_sql('player_team_seasons', conn, if_exists='append', index=False)
 
+        snapshot_teams.to_sql('snapshot_team_stats', conn, if_exists='append', index=False)
+        snapshot_players.to_sql('snapshot_player_team', conn, if_exists='append', index=False)
+
         conn.executescript((SQL_DIR / "features.sql").read_text(encoding="utf-8"))
+        conn.executescript((SQL_DIR / "snapshot_features.sql").read_text(encoding="utf-8"))
         conn.commit()
 
         print(f"\nBuilt {DB_FILE}")
         for table in ['teams', 'players', 'team_season_results', 'team_season_defense', 'player_team_seasons',
-                      'season_lengths', 'player_season_stats', 'team_season_features']:
+                      'season_lengths', 'player_season_stats', 'team_season_features',
+                      'snapshot_team_stats', 'snapshot_player_team', 'snapshot_team_features']:
             count = conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
             print(f"  {table:<22} {count:>6} rows")
 

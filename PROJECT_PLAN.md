@@ -11,7 +11,7 @@ An end-to-end data project analyzing 30 seasons of NBA team-seasons (1996-97 onw
 
 ### Key Definitions (locked in)
 - **League:** NBA
-- **Time range:** 1996-97 to the last completed season (30 seasons as of 2025-26). stats.nba.com has no player stats before 1996-97, so earlier seasons would need scraping basketball-reference — not worth it for the extra data. Optional robustness check: rerun the model on 2004-05+ only (after hand-checking was removed) to see if the answer changes by era.
+- **Time range:** main study 1996-97 to the last completed season (30 seasons as of 2025-26); 1983-84 to 1995-96 (13 seasons, the first with 16-team playoffs) as an independent replication. stats.nba.com has complete player game logs back to 1983-84; official defensive ratings start in 1996-97, so earlier ones are estimated from team box scores (rank correlation 0.99 with the official rating where both exist). Robustness check: rerun the model on 2004-05+ only (after hand-checking was removed).
 - **"Elite scorer":** A player who ranked in the top 5 / top 10 / top 15 in the league in points-per-game that specific season (all three thresholds will be tested — see Section 5)
 - **"On the roster":** Played 50+ games for the team that season (filters out injuries, trades, garbage-time call-ups)
 - **Scoring balance:** Standard deviation of PPG among a team's top 5–6 scorers (low = balanced, high = one player carrying the team)
@@ -49,7 +49,7 @@ Rather than a coarse "did they win the championship" flag, every team-season get
 - **NBA Stats API** — deeper historical data
 - **basketball-reference.com** — most complete historical coverage; may require scraping if no API access
 
-*(Resolved: verified via nba_api — team standings and playoff games are complete back to 1985-86, but player stats only start in 1996-97, which sets the start of the range.)*
+*(Resolved: everything comes from nba_api / stats.nba.com. Team standings, playoff games and player game logs are complete back to 1983-84; defensive ratings before 1996-97 are estimated from box scores.)*
 
 ### Proposed SQL schema (simplified)
 ```
@@ -119,7 +119,8 @@ This is observational data: results show association, not cause. Some effects ca
 4. **Exploratory analysis** — done (notebooks/01) — answer the "big question" directly with simple SQL queries and a chart (e.g., avg. elite-scorer count of champions vs. non-champions)
 5. **Build & compare the three regression models**, validate on holdout data — done (notebooks/02; defense added as a control, plus two alternative star definitions)
    - Robustness checks — done (notebooks/03): all results hold except the two-star effect, which depends on the Lakers, Heat and Warriors
-6. **Apply best model to current season** for championship-odds predictions
+   - Earlier-era replication — done (notebooks/05): 1983-84 to 1995-96 confirms the spread, one-star and defense results; the two-star advantage is a post-1996 pattern
+6. **Apply best model to current season** for championship-odds predictions — done (notebooks/04): trained on early-season snapshots of every past season (same ~20-game point), champion picked by a within-season conditional logit; record + defense + talent + scoring spread won the backtest
 7. **Build the Power BI dashboard** — headline story + team comparisons + this year's predictions
 8. **Deploy a Streamlit app** — pick a team, see historical trends and this year's predicted odds
 9. **Write the README and publish to GitHub** — question, method, findings, limitations, what you'd improve

@@ -1,6 +1,6 @@
 """
 Pulls regular-season scoring for every player, split by team, for every completed
-NBA season from 1996-97 onwards via nba_api (PlayerGameLogs - one call per season).
+NBA season from 1983-84 onwards via nba_api (PlayerGameLogs - one call per season).
 
 A player traded mid-season gets one row per team, so the "played 50+ games for the team"
 roster rule can be applied per team. League-wide scoring ranks (combined across teams)

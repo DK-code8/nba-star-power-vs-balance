@@ -13,6 +13,7 @@
 --     top 5 (and top 6) roster scorers - low = balanced, high = one player carrying the team.
 --   * Total talent: combined team PPG of the top 5 roster scorers (control variable).
 --   * Defense: defensive rating, points allowed per 100 possessions (control variable, lower = better).
+--     Official from 1996-97, estimated from team box scores before that (see fetch_team_defense.py).
 --   * Season Success Score = win% + 0.15 per series won in rounds 1-3 + 0.30 for winning the Finals.
 
 DROP TABLE IF EXISTS team_season_features;
@@ -138,6 +139,8 @@ SELECT
     f.scoring_std_dev_top5,
     f.scoring_std_dev_top6,
     d.def_rating,
+    d.def_rating_source,
+    d.def_rating_estimate,
     ROUND(
         r.win_pct
         + 0.15 * MIN(r.playoff_rounds_won, 3)
