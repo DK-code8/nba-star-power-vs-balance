@@ -92,7 +92,7 @@ So the core question is sharpened to: **among teams with similar total scoring t
 - **Compare models on out-of-sample error**, not only in-sample R², since differences between cutoffs may be small.
 
 ### Caveat for the write-up
-This is observational data: results show association, not cause. Some effects can run backwards — a star on a bad team can pile up points because someone has to take the shots, and on great teams starters sit out blowouts, which lowers their PPG.
+This is observational data: results show association, not cause. Some effects can run backwards — a star on a bad team can pile up points because someone has to take the shots, and on great teams starters sit out blowouts, which lowers their PPG. Both push the measured star effect *down*, and measuring stars by last season's scoring makes it larger (notebook 03, section 4), so the estimates are cautious. Notebook 06 tests star absences, the closest thing to an experiment the data allows.
 
 ---
 
@@ -119,6 +119,8 @@ This is observational data: results show association, not cause. Some effects ca
 4. **Exploratory analysis** — done (notebooks/01) — answer the "big question" directly with simple SQL queries and a chart (e.g., avg. elite-scorer count of champions vs. non-champions)
 5. **Build & compare the three regression models**, validate on holdout data — done (notebooks/02; defense added as a control, plus two alternative star definitions)
    - Robustness checks — done (notebooks/03): all results hold except the two-star effect, which depends on the Lakers, Heat and Warriors
+   - Star status vs team situation — done (notebooks/03, section 4): measuring stars by last season's scoring makes the effect larger, so the estimates are cautious
+   - Star absences — done (notebooks/06): the same team without its top scorer loses ~2.7 points a game, more for top-10 scorers (3.9) and for concentrated teams (3.8 vs 1.6 for balanced)
    - Earlier-era replication — done (notebooks/05): 1983-84 to 1995-96 confirms the spread, one-star and defense results; the two-star advantage is a post-1996 pattern
 6. **Apply best model to current season** for championship-odds predictions — done (notebooks/04): trained on early-season snapshots of every past season (same ~20-game point), champion picked by a within-season conditional logit; record + defense + talent + scoring spread won the backtest
 7. **Build the Power BI dashboard** — headline story + team comparisons + this year's predictions

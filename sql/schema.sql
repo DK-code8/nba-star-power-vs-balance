@@ -1,6 +1,10 @@
 -- Base tables, loaded from the CSVs in data/ by build_database.py.
 -- Derived tables (scoring ranks, team features) are built from these in features.sql.
 
+DROP TABLE IF EXISTS top_scorer_games;
+DROP TABLE IF EXISTS team_season_margins;
+DROP TABLE IF EXISTS player_games;
+DROP TABLE IF EXISTS team_games;
 DROP TABLE IF EXISTS snapshot_team_features;
 DROP TABLE IF EXISTS snapshot_player_stats;
 DROP TABLE IF EXISTS snapshot_lengths;
@@ -95,4 +99,30 @@ CREATE TABLE snapshot_player_team (
     points          INTEGER NOT NULL,
     ppg             REAL    NOT NULL,
     PRIMARY KEY (season, player_id, team_id)
+);
+
+-- Game-by-game data for the star-absence analysis (source: fetch_game_logs.py). Regular season only.
+CREATE TABLE team_games (
+    season          TEXT    NOT NULL,
+    game_id         TEXT    NOT NULL,
+    game_date       TEXT    NOT NULL,
+    team_id         INTEGER NOT NULL REFERENCES teams (team_id),
+    opponent_id     INTEGER NOT NULL REFERENCES teams (team_id),
+    home            INTEGER NOT NULL,   -- 1 = home game
+    won             INTEGER NOT NULL,
+    points          INTEGER NOT NULL,
+    opp_points      INTEGER NOT NULL,
+    margin          INTEGER NOT NULL,   -- points - opp_points
+    PRIMARY KEY (season, game_id, team_id)
+);
+
+-- One row per player per game played (minutes > 0)
+CREATE TABLE player_games (
+    season          TEXT    NOT NULL,
+    game_id         TEXT    NOT NULL,
+    team_id         INTEGER NOT NULL REFERENCES teams (team_id),
+    player_id       INTEGER NOT NULL,
+    minutes         REAL    NOT NULL,
+    points          INTEGER NOT NULL,
+    PRIMARY KEY (season, game_id, player_id)
 );

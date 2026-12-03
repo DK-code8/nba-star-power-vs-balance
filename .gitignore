@@ -19,3 +19,7 @@ data/*_[0-9]*_[0-9]*.csv
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Game-level data for notebook 06 (~50 MB) - recreate with fetch_game_logs.py
+data/team_games.csv
+data/player_games.csv

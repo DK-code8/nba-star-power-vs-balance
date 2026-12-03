@@ -3,10 +3,11 @@ Builds the SQLite database data/nba.db from the CSVs made by the fetch scripts:
   1. creates the base tables (sql/schema.sql) and loads the CSVs into them
   2. builds the derived tables - scoring ranks and team features (sql/features.sql)
   3. builds the same features for the early-season snapshots (sql/snapshot_features.sql)
+  4. builds the game-by-game star-absence table (sql/absence_features.sql)
 
 Safe to re-run: every run rebuilds the database from scratch.
 Run the fetch scripts first:  fetch_team_results.py, fetch_player_stats.py, fetch_team_defense.py,
-fetch_snapshots.py
+fetch_snapshots.py, fetch_game_logs.py
 """
 
 import sqlite3
@@ -52,6 +53,10 @@ def main():
     team_defense = pd.read_csv(defense_file)
     snapshot_teams = pd.read_csv(snapshot_team_file)
     snapshot_players = pd.read_csv(snapshot_player_file)
+    team_games_file, player_games_file = input_csv("team_games"), input_csv("player_games")
+    print(f"Loading {team_games_file.name} and {player_games_file.name}")
+    team_games = pd.read_csv(team_games_file, dtype={'game_id': str})
+    player_games = pd.read_csv(player_games_file, dtype={'game_id': str})
 
     with closing(sqlite3.connect(DB_FILE)) as conn:
         conn.executescript((SQL_DIR / "schema.sql").read_text(encoding="utf-8"))
@@ -64,17 +69,21 @@ def main():
 
         snapshot_teams.to_sql('snapshot_team_stats', conn, if_exists='append', index=False)
         snapshot_players.to_sql('snapshot_player_team', conn, if_exists='append', index=False)
+        team_games.to_sql('team_games', conn, if_exists='append', index=False)
+        player_games.to_sql('player_games', conn, if_exists='append', index=False)
 
         conn.executescript((SQL_DIR / "features.sql").read_text(encoding="utf-8"))
         conn.executescript((SQL_DIR / "snapshot_features.sql").read_text(encoding="utf-8"))
+        conn.executescript((SQL_DIR / "absence_features.sql").read_text(encoding="utf-8"))
         conn.commit()
 
         print(f"\nBuilt {DB_FILE}")
         for table in ['teams', 'players', 'team_season_results', 'team_season_defense', 'player_team_seasons',
                       'season_lengths', 'player_season_stats', 'team_season_features',
-                      'snapshot_team_stats', 'snapshot_player_team', 'snapshot_team_features']:
+                      'snapshot_team_stats', 'snapshot_player_team', 'snapshot_team_features',
+                      'team_games', 'player_games', 'top_scorer_games']:
             count = conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
-            print(f"  {table:<22} {count:>6} rows")
+            print(f"  {table:<22} {count:>7} rows")
 
 
 if __name__ == "__main__":

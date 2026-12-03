@@ -23,7 +23,8 @@ from 1996-97; earlier ones are estimated from the official team box scores (see 
 | 2. Player scoring | `fetch_player_stats.py` | `data/player_team_seasons.csv`: games and points per player, per team, per season |
 | 2b. Team defense | `fetch_team_defense.py` | `data/team_season_defense.csv`: defensive rating per team-season (official, or box-score estimate before 1996-97) |
 | 2c. Early-season snapshots | `fetch_snapshots.py` | `data/snapshot_*.csv`: every season from 1996-97, including the current one, cut at the share of the schedule played so far this season |
-| 3. Database + features | `build_database.py` (`sql/schema.sql`, `sql/features.sql`, `sql/snapshot_features.sql`) | `data/nba.db` (SQLite) |
+| 2d. Game-by-game data | `fetch_game_logs.py` | `data/team_games.csv`, `data/player_games.csv`: every game's result and who played (not committed, ~50 MB) |
+| 3. Database + features | `build_database.py` (`sql/schema.sql`, `sql/features.sql`, `sql/snapshot_features.sql`, `sql/absence_features.sql`) | `data/nba.db` (SQLite) |
 
 Key tables in `data/nba.db`:
 - `player_season_stats`: league-wide PPG and scoring rank per player-season (qualified = played 60%+ of the season's games)
@@ -40,6 +41,7 @@ Key tables in `data/nba.db`:
 | 3. Robustness checks | [`notebooks/03_robustness_checks.ipynb`](notebooks/03_robustness_checks.ipynb) | Done |
 | 4. Current-season predictions | [`notebooks/04_current_season_predictions.ipynb`](notebooks/04_current_season_predictions.ipynb) | Done |
 | 5. Earlier era (1983-96) replication | [`notebooks/05_earlier_era.ipynb`](notebooks/05_earlier_era.ipynb) | Done |
+| 6. Star absences (closest to cause and effect) | [`notebooks/06_star_absences.ipynb`](notebooks/06_star_absences.ipynb) | Done |
 
 Charts are saved to `figures/`.
 
@@ -49,6 +51,8 @@ At the same total scoring talent and the same defense, across 892 team-seasons (
 - **One top-10 scorer** adds about +0.08 to the Season Success Score (about 7 wins' worth), and holds up under every check.
 - **The advantage is mostly a playoff effect:** a top-10 scorer adds ~2 regular-season wins, but at the same regular-season
   record goes with about 0.3 more playoff series won.
+- **It isn't just stars on bad teams padding their numbers.** Measuring stars by *last* season's scoring, which this
+  season's team can't distort, makes the effect larger (+0.11), so the main estimates are on the cautious side.
 - **Two top-10 scorers looked even better (+0.29), but that's driven by three franchises.** The Lakers, Heat and Warriors duos
   won 6 titles; the other 10 two-star teams won none. A second top scorer is not a reliable formula on its own.
 - **Defense is the biggest single factor**, which explains how balanced teams like the Spurs won titles.
@@ -69,6 +73,18 @@ The same models on 13 earlier seasons (331 team-seasons) that played no part in 
   one-star teams. Every one of them had an above-average defense.
 
 ![Era comparison](figures/05_era_comparison.png)
+
+### Star absences: the same team with and without its top scorer
+Stars miss games through injury and rest, while the season, coach and teammates stay the same. Comparing each team
+with itself across about 84,000 games (1983-2026):
+- **Losing the top scorer costs about 2.7 points per game**, cutting the chance of winning from 51% to 42%.
+- **Star value is real:** losing a top-10 scorer costs 3.9 points, against 2.1 for a non-star top scorer.
+- **Balance is insurance:** balanced teams lose 1.6 points without their top scorer, concentrated teams 3.8.
+- These hold for injury-like absences only, with the end of the season included, and in both eras.
+
+**Star power raises the ceiling; balance raises the floor.**
+
+![Star absences](figures/06_absence_effect.png)
 
 ### 2026-27 title odds (after ~20 games, through 30 Nov 2026)
 The model is trained on what every past team looked like at the same point of its season. It picks the champion from
@@ -94,6 +110,7 @@ python fetch_team_results.py    # ~4 min
 python fetch_player_stats.py    # ~2 min
 python fetch_team_defense.py    # ~3 min
 python fetch_snapshots.py       # ~2 min - rerun during the season to update the predictions
+python fetch_game_logs.py       # ~5 min
 python build_database.py        # seconds
 ```
 `test_nba_api.py` is the original API smoke test.
