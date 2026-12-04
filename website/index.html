@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Star Power vs Balance</title>
+  <meta name="description" content="Does star power or balance win NBA championships? 43 seasons of data, explained for everyone.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23257de0'/%3E%3Cpath d='M2 16h28M16 2v28M6 6c5 5 5 15 0 20M26 6c-5 5-5 15 0 20' stroke='%23fff' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Hand-drawn basketball sketches, used in the page margins (placed by main.js) and behind the title -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="sketchy" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.6"/>
+    </filter>
+    <symbol id="sym-ball" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="40"/>
+      <path d="M10 50H90M50 10V90M22 22C40 38 40 62 22 78M78 22C60 38 60 62 78 78"/>
+    </symbol>
+    <symbol id="sym-hoop" viewBox="0 0 170 180">
+      <path d="M128 30H150V178M140 178H160"/>
+      <rect x="40" y="8" width="88" height="60" rx="3"/>
+      <rect x="66" y="34" width="36" height="24"/>
+      <ellipse cx="84" cy="72" rx="22" ry="5"/>
+      <path d="M62 72L69 110M73 73L76 112M84 74V112M95 73L92 112M106 72L99 110"/>
+      <path d="M64 82L73 94L84 82L95 94L105 82M68 98L76 108L84 98L92 108L100 98"/>
+    </symbol>
+    <symbol id="sym-court" viewBox="0 0 200 190">
+      <rect x="5" y="5" width="190" height="180"/>
+      <rect x="72" y="5" width="56" height="76"/>
+      <path d="M70 81A30 30 0 0 0 130 81"/>
+      <path d="M70 81A30 30 0 0 1 130 81" stroke-dasharray="5 6"/>
+      <path d="M20 5V42A82 82 0 0 0 180 42V5"/>
+      <circle cx="100" cy="21" r="5"/>
+      <path d="M89 13H111M70 185A30 30 0 0 1 130 185"/>
+    </symbol>
+    <symbol id="sym-dribble" viewBox="0 0 140 200">
+      <circle cx="68" cy="26" r="12"/>
+      <path d="M68 38C70 64 67 86 64 108"/>
+      <path d="M68 54C82 66 90 80 96 98M68 54C54 64 46 76 42 92"/>
+      <path d="M64 108C58 132 52 154 46 182H32M64 108C76 128 84 150 92 180H106"/>
+      <circle cx="100" cy="150" r="11"/>
+      <path d="M89 150H111M100 139V161"/>
+      <path d="M100 112V128" stroke-dasharray="3 5"/>
+    </symbol>
+    <symbol id="sym-shoot" viewBox="0 0 140 220">
+      <circle cx="71" cy="14" r="11"/>
+      <path d="M60 14H82M71 3V25"/>
+      <circle cx="70" cy="60" r="12"/>
+      <path d="M70 72C66 52 63 40 64 26M70 72C78 54 80 42 78 26"/>
+      <path d="M70 72V142"/>
+      <path d="M70 142C62 162 60 176 52 194H40M70 142C80 160 84 174 90 192H102"/>
+      <path d="M50 206C62 212 80 212 92 206" stroke-dasharray="4 5"/>
+    </symbol>
+    <symbol id="sym-play" viewBox="0 0 180 150">
+      <circle cx="30" cy="112" r="9"/><circle cx="92" cy="124" r="9"/><circle cx="152" cy="106" r="9"/>
+      <circle cx="58" cy="46" r="9"/><circle cx="128" cy="40" r="9"/>
+      <path d="M44 100L54 110M54 100L44 110M104 110L114 120M114 110L104 120M64 64L74 74M74 64L64 74"/>
+      <path d="M36 100C50 74 66 64 84 58" stroke-dasharray="5 5"/>
+      <path d="M78 54L86 57L80 63"/>
+      <path d="M140 46C156 62 160 80 154 94"/>
+      <path d="M150 86L154 96L160 88"/>
+      <path d="M98 118C110 96 116 78 122 56"/>
+      <path d="M116 62L122 54L126 63"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="doodles" id="doodles" aria-hidden="true"></div>
+
+<header class="topbar">
+  <span class="brand">Star Power vs Balance</span>
+  <span class="now" id="now-reading"></span>
+  <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch light or dark theme">Theme</button>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main>
+
+<section class="hero">
+  <svg class="hero-court" viewBox="0 0 200 190" aria-hidden="true"><use href="#sym-court"/></svg>
+  <div>
+    <div class="vs"><span>ONE SUPERSTAR</span><span>vs</span><span>FIVE EQUALS</span></div>
+    <h1>Star Power<br>vs Balance</h1>
+    <p>What wins NBA championships? 43 seasons of data, explained for everyone. No basketball knowledge needed.</p>
+    <div class="scroll-cue">Scroll to begin ↓</div>
+  </div>
+</section>
+
+<!-- 1 -->
+<section class="chapter" id="ch1" data-title="1 · Superteam or squad?">
+  <p class="kicker">Chapter 1</p>
+  <h2>Superteam or squad?</h2>
+  <p class="lead">In 1992, the Chicago Bulls won the NBA championship with Michael Jordan scoring 30 points a game, more than a quarter of the team's points. Two years earlier, the Detroit Pistons won it with no player scoring more than 18.5. Their points came from everyone.</p>
+  <p>Two champions, two opposite recipes. One team built around a superstar. One team where everybody chipped in.</p>
+  <div class="figure reveal">
+    <h3>Two champions, two shapes</h3>
+    <p class="sub"><button class="term" data-term="points-per-game">Points per game</button> of each champion's top five scorers</p>
+    <div id="ch1-chart" class="chart"></div>
+    <p class="source">Source: NBA stats, regular season.</p>
+  </div>
+  <p>So which recipe wins more often? Is it better to have a <button class="term" data-term="star">star</button>, or a <button class="term" data-term="balanced-team">balanced</button> team? This site follows 43 seasons of NBA basketball to find out.</p>
+</section>
+
+<!-- 2 -->
+<section class="chapter" id="ch2" data-title="2 · Basketball in 60 seconds">
+  <p class="kicker">Chapter 2</p>
+  <h2>Basketball in 60 seconds</h2>
+  <p>Five ideas are all you need for the rest of the story. Tap a card to flip it.</p>
+  <div class="cards">
+    <button class="card" type="button"><div class="card-inner">
+      <div class="card-face"><span class="num">1</span><span class="word">Points</span><span class="hint">Tap to flip</span></div>
+      <div class="card-face card-back">Teams score by putting the ball through the hoop. A player's points per game is his average per game, and the best scorers average around 30.</div>
+    </div></button>
+    <button class="card" type="button"><div class="card-inner">
+      <div class="card-face"><span class="num">2</span><span class="word">The season</span><span class="hint">Tap to flip</span></div>
+      <div class="card-face card-back">Each of the 30 teams plays 82 games in the regular season. The best 16 go on to the playoffs.</div>
+    </div></button>
+    <button class="card" type="button"><div class="card-inner">
+      <div class="card-face"><span class="num">3</span><span class="word">The playoffs</span><span class="hint">Tap to flip</span></div>
+      <div class="card-face card-back">Teams face each other in series: the first to win four games goes through. Win four series in a row and you're the champion.</div>
+    </div></button>
+    <button class="card" type="button"><div class="card-inner">
+      <div class="card-face"><span class="num">4</span><span class="word">Star vs balance</span><span class="hint">Tap to flip</span></div>
+      <div class="card-face card-back">A star here means one of the league's top 10 scorers. A balanced team spreads its scoring evenly; a concentrated team relies on one or two players.</div>
+    </div></button>
+    <button class="card" type="button"><div class="card-inner">
+      <div class="card-face"><span class="num">5</span><span class="word">Defense</span><span class="hint">Tap to flip</span></div>
+      <div class="card-face card-back">Scoring is only half the game. Defense is stopping the other team from scoring.</div>
+    </div></button>
+  </div>
+  <p>Words with a dotted underline, like <button class="term" data-term="playoffs">playoffs</button>, explain themselves when you tap them.</p>
+</section>
+
+<!-- 3 -->
+<section class="chapter" id="ch3" data-title="3 · The data">
+  <p class="kicker">Chapter 3</p>
+  <h2>Not an opinion: every game from 43 seasons</h2>
+  <p>Everything here comes from the NBA's own statistics website. It covers every season from 1983-84 to 2025-26: the records, playoff results and scoring of every team and player.</p>
+  <div class="counters reveal" id="counters">
+    <div class="counter"><div class="value" data-count="counts.seasons">43</div><div class="label">seasons</div></div>
+    <div class="counter"><div class="value" data-count="counts.team_seasons">1,223</div><div class="label">team-seasons</div></div>
+    <div class="counter"><div class="value" data-count="counts.players">3,584</div><div class="label">players</div></div>
+    <div class="counter"><div class="value" data-count="counts.games">49,117</div><div class="label">games</div></div>
+    <div class="counter"><div class="value" data-count="counts.player_games">1,013,007</div><div class="label">player-games</div></div>
+  </div>
+  <p>The numbers are checked against NBA history: every champion and every scoring leader matches the record books.</p>
+</section>
+
+<!-- 4 -->
+<section class="chapter" id="ch4" data-title="4 · A first look">
+  <p class="kicker">Chapter 4</p>
+  <h2>A first look: champions usually have a star</h2>
+  <div class="guess" data-answer="3">
+    <p class="q">Out of every 4 champions, how many had one of the league's top 10 scorers?</p>
+    <div class="options"><button type="button" data-value="1">1</button><button type="button" data-value="2">2</button><button type="button" data-value="3">3</button><button type="button" data-value="4">4</button><button type="button" class="skip" data-skip>Just show me</button></div>
+    <p class="feedback" aria-live="polite"></p>
+  </div>
+  <div class="after-guess">
+    <p>Since 1983, <strong><span data-fill="star_share.champions" data-format="pct">74%</span> of champions</strong> had a top-10 scorer on the roster. Among all other teams, only <strong><span data-fill="star_share.others" data-format="pct">31%</span></strong> did.</p>
+    <div class="figure">
+      <h3>Three in four champions had a top-10 scorer</h3>
+      <p class="sub">Every champion since 1983-84, in order. Hover or tap a square for the team.</p>
+      <div id="ch4-grid" class="chart"></div>
+      <div class="legend"><span><i class="swatch" style="background:var(--accent)"></i>Had a top-10 scorer</span><span><i class="swatch" style="background:var(--muted)"></i>Didn't</span></div>
+    </div>
+    <p>Case closed? Not yet. The next chapter explains why this comparison is unfair.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="chapter wide" id="ch5" data-title="5 · The trap">
+  <div style="max-width:760px;margin:0 auto">
+    <p class="kicker">Chapter 5</p>
+    <h2>The trap: star teams are usually just better teams</h2>
+    <p>Imagine comparing restaurants with a celebrity chef to restaurants without one. The celebrity-chef places probably get better reviews. But they may also have bigger budgets, better locations and better staff. Is it the chef, or everything else?</p>
+  </div>
+  <div class="scrolly">
+    <div class="steps">
+      <div class="step" data-step="0"><div>Each dot is one team-season since 1996. Further right means more <button class="term" data-term="total-scoring-talent">total scoring talent</button>; higher means a more successful season, measured by the <button class="term" data-term="season-success-score">Season Success Score</button>.</div></div>
+      <div class="step" data-step="1"><div>Teams with a top-10 scorer light up. They sit mostly to the <strong>right</strong>: they have more talent overall, and win <span data-fill="scatter.win_pct.star" data-format="pct">57%</span> of their games against <span data-fill="scatter.win_pct.other" data-format="pct">47%</span> for other teams.</div></div>
+      <div class="step" data-step="2"><div>So the fair question is: <strong>take teams with the same talent</strong>. Here, only teams of similar talent stay in view. Do the ones with a star still do better? <span id="ch5-band-note"></span></div></div>
+    </div>
+    <div class="sticky">
+      <div class="figure">
+        <h3 id="ch5-title">Talent and success, every team since 1996</h3>
+        <p class="sub" id="ch5-sub">Each dot is a team-season</p>
+        <div id="ch5-scatter" class="chart"></div>
+        <div class="legend" id="ch5-legend"><span><i class="swatch dot" style="background:var(--accent)"></i>Has a top-10 scorer</span><span><i class="swatch dot" style="background:var(--muted)"></i>No top-10 scorer</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="chapter" id="ch6" data-title="6 · The fair comparison">
+  <p class="kicker">Chapter 6</p>
+  <h2>The fair comparison</h2>
+  <div class="guess" data-answer="star">
+    <p class="q">Two teams, same talent, same defense. One has a star, the other is balanced. Which does better?</p>
+    <div class="options"><button type="button" data-value="star">The star team</button><button type="button" data-value="balanced">The balanced team</button><button type="button" data-value="same">No difference</button><button type="button" class="skip" data-skip>Just show me</button></div>
+    <p class="feedback" aria-live="polite"></p>
+  </div>
+  <div class="after-guess">
+    <p>To compare like with like, the project uses <button class="term" data-term="regression">regression</button>: it works out the effect of one thing (having a star) while <button class="term" data-term="holding-fixed-at-equal-talent">holding others fixed</button> (talent and defense).</p>
+    <div class="stats">
+      <div class="stat">
+        <div class="big accent">+<span data-fill="main_models.one_star_wins" data-format="num0">7</span> wins</div>
+        <div class="what">What one top-10 scorer is worth over a season, at equal talent and defense (counting regular season and playoffs).</div>
+        <div id="ch6-wins"></div>
+      </div>
+    </div>
+    <p>The same holds the other way round. At equal talent, the more a team's scoring is <button class="term" data-term="concentrated-team">concentrated</button> in one or two players, the better it does.</p>
+    <div class="figure">
+      <h3>Concentrated teams beat expectations; balanced teams fall short</h3>
+      <p class="sub">Wins above or below what each team's talent and defense predict, by how it spreads its scoring (1996-2026)</p>
+      <div id="ch6-balance" class="chart"></div>
+    </div>
+    <p>Balance never came out ahead, in any version of the analysis.</p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="chapter" id="ch7" data-title="7 · Stars shine in the playoffs">
+  <p class="kicker">Chapter 7</p>
+  <h2>Stars shine in the playoffs</h2>
+  <p>Where does the star's advantage come from? Mostly not the <button class="term" data-term="regular-season">regular season</button>.</p>
+  <div class="stats reveal">
+    <div class="stat">
+      <div class="big">+<span data-fill="main_models.regular_season_wins" data-format="num0">2</span> wins</div>
+      <div class="what">In the regular season: a star adds about 2 wins out of 82 games.</div>
+      <div id="ch7-regular"></div>
+    </div>
+    <div class="stat">
+      <div class="big accent">+1 series</div>
+      <div class="what">In the playoffs: for every 3 star teams, about one extra <button class="term" data-term="series">series</button> won, compared with teams of the same record.</div>
+      <div id="ch7-playoffs"></div>
+    </div>
+  </div>
+  <p>In the playoffs, coaches shorten their rotations, stars play more minutes, and the ball goes to the best player when it matters.</p>
+</section>
+
+<!-- 8 -->
+<section class="chapter" id="ch8" data-title="8 · The two-star myth">
+  <p class="kicker">Chapter 8</p>
+  <h2>The two-star myth</h2>
+  <p>If one star helps, surely two help more? At first the numbers said yes, by a lot.</p>
+  <div class="guess" data-answer="6">
+    <p class="q">Since 1983, 25 teams had two of the league's top 10 scorers. How many won the title?</p>
+    <div class="options"><button type="button" data-value="2">2</button><button type="button" data-value="6">6</button><button type="button" data-value="12">12</button><button type="button" data-value="18">18</button><button type="button" class="skip" data-skip>Just show me</button></div>
+    <p class="feedback" aria-live="polite"></p>
+  </div>
+  <div class="after-guess">
+    <div class="figure">
+      <h3>All six titles went to three franchises' duos</h3>
+      <p class="sub">Every <button class="term" data-term="two-star-team">two-star team</button> since 1983-84. Trophies mark champions; hover or tap a dot for the players.</p>
+      <div id="ch8-timeline" class="chart"></div>
+      <div class="legend"><span><i class="swatch dot" style="background:var(--accent)"></i>Lakers, Heat or Warriors</span><span><i class="swatch dot" style="background:var(--muted)"></i>Other teams</span><span>🏆 Champion</span></div>
+    </div>
+    <p>The six titles: Shaquille O'Neal and Kobe Bryant's Lakers (twice), LeBron James and Dwyane Wade's Heat (twice), and Stephen Curry's Warriors, with Klay Thompson and later Kevin Durant. The other 19 two-star teams won <strong>nothing</strong>.</p>
+    <p>So "get two stars" isn't a formula. A handful of historic duos won; most two-star teams didn't.</p>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="chapter" id="ch9" data-title="9 · Defense, the quiet king">
+  <p class="kicker">Chapter 9</p>
+  <h2>Defense, the quiet king</h2>
+  <p>Every model in this project found the same thing: <button class="term" data-term="defense">defense</button> is the single biggest factor in success. Being one step better than average at defense is worth more than twice the same step in scoring talent.</p>
+  <div class="figure reveal">
+    <h3><span id="ch9-count">39 of 43</span> champions had a top-10 defense</h3>
+    <p class="sub">Each dot is a champion, placed by its <button class="term" data-term="defensive-rating">defensive rating</button> rank that season (1 = best defense)</p>
+    <div id="ch9-strip" class="chart"></div>
+  </div>
+  <p>That's how balanced teams like the Pistons and the Spurs won titles without a scoring star.</p>
+</section>
+
+<!-- 10 -->
+<section class="chapter" id="ch10" data-title="10 · Back to the 1980s">
+  <p class="kicker">Chapter 10</p>
+  <h2>Back to the 1980s</h2>
+  <p>A good scientific result should hold up on data it has never seen. The main analysis used 1996 to 2026, so the project repeated it on 13 earlier seasons, 1983 to 1996: Magic and Bird, the Bad Boys Pistons, Jordan's first titles. That's called a <button class="term" data-term="replication">replication</button>.</p>
+  <div class="figure reveal">
+    <h3>Same answer in both eras, except two stars</h3>
+    <p class="sub">Effect on the Season Success Score at equal talent and defense, with its <button class="term" data-term="confidence-range">confidence range</button></p>
+    <div id="ch10-eras" class="chart"></div>
+    <div class="legend"><span><i class="swatch dot" style="background:var(--accent-soft)"></i>1983-1996</span><span><i class="swatch dot" style="background:var(--accent)"></i>1996-2026</span></div>
+  </div>
+  <p>Concentrated scoring beat balance by the same amount in both eras, and defense was again the biggest factor. The one-star advantage pointed the same way but was smaller and less certain in that shorter era. The two-star advantage didn't exist at all.</p>
+</section>
+
+<!-- 11 -->
+<section class="chapter" id="ch11" data-title="11 · When the star sits">
+  <p class="kicker">Chapter 11</p>
+  <h2>When the star sits</h2>
+  <p>So far, every comparison was between different teams. But stars sometimes miss games through injury or rest, while everything else stays the same: same team, same coach, same season. That's the closest thing to an experiment the data allows.</p>
+  <div class="figure reveal">
+    <h3>Balanced teams cope; concentrated teams sink</h3>
+    <p class="sub">Change in <button class="term" data-term="point-margin">point margin</button> per game when the team's top scorer is out, 1983-2026</p>
+    <div class="toggle" role="group" aria-label="Top scorer">
+      <button type="button" class="on" data-star="in">Top scorer playing</button>
+      <button type="button" data-star="out">Top scorer out</button>
+    </div>
+    <div id="ch11-bars" class="chart"></div>
+  </div>
+  <p>When a team's top scorer is out, it loses each game by about <strong><span data-fill="absences.overall.estimate" data-format="abs1">2.7</span> points</strong> more, and its chance of winning drops from <span data-fill="absences.win_rate_played" data-format="pct">51%</span> to about <span id="ch11-win-out">42%</span>. If he's a top-10 scorer the drop is bigger.</p>
+  <p>But here balance strikes back: <strong>balanced teams lose only <span data-fill="absences.by_balance.balanced.estimate" data-format="abs1">1.6</span> points a game, concentrated teams <span data-fill="absences.by_balance.concentrated.estimate" data-format="abs1">3.8</span></strong>, more than twice as much. Star power lifts a team higher, but it makes the team fragile. Balance is insurance.</p>
+</section>
+
+<!-- 12 -->
+<section class="chapter" id="ch12" data-title="12 · The verdict">
+  <p class="kicker">Chapter 12</p>
+  <h2>The verdict</h2>
+  <p>So, does star power or balance win championships?</p>
+  <ul class="verdict reveal">
+    <li><span class="icon">★</span><div><b>Star power, mostly.</b>At equal talent and defense, teams built around a star do better, worth about 7 wins.</div></li>
+    <li><span class="icon">🏆</span><div><b>Especially in the playoffs,</b>where stars play the most.</div></li>
+    <li><span class="icon">🛡</span><div><b>But defense matters most.</b>Almost every champion had a top-10 defense.</div></li>
+    <li><span class="icon">2</span><div><b>Two stars is not a formula.</b>It worked for a few legendary duos, not in general.</div></li>
+    <li><span class="icon">⚖</span><div><b>Balance is insurance.</b>Balanced teams cope far better when their best player is out.</div></li>
+  </ul>
+  <p class="punchline">Star power raises the ceiling.<br>Balance raises the floor.</p>
+</section>
+
+<!-- 13 -->
+<section class="chapter" id="ch13" data-title="13 · This season">
+  <p class="kicker">Chapter 13</p>
+  <h2>This season's title odds</h2>
+  <p>The <span data-fill="title_odds.season">2026-27</span> season is underway. To estimate each team's chances, the model learned from what every past team looked like at the same early point of its season (a <button class="term" data-term="snapshot">snapshot</button>), and which of them went on to win.</p>
+  <p>In a <button class="term" data-term="backtest">backtest</button> on <span data-fill="title_odds.backtest.seasons">30</span> past seasons, it gave the eventual champion a <span data-fill="title_odds.backtest.avg_champion_odds" data-format="pct">27%</span> chance on average, against <span data-fill="title_odds.backtest.random_guess" data-format="pct">3%</span> for a random guess. Its favourite won the title <span data-fill="title_odds.backtest.favourite_won">14</span> times.</p>
+  <div class="figure reveal">
+    <h3 id="ch13-title">Title odds after about 20 games</h3>
+    <p class="sub" id="ch13-sub"></p>
+    <div id="ch13-odds" class="chart"></div>
+    <div class="legend"><span><i class="swatch dot" style="background:var(--accent)"></i>Main model</span><span><i class="swatch" style="background:var(--accent-soft);height:6px"></i>80% range</span><span><i class="swatch dot hollow"></i>Version without the star term</span></div>
+  </div>
+  <p id="ch13-note">The <strong>San Antonio Spurs</strong> are the steadiest favourite in every version of the model. The <strong>Los Angeles Lakers</strong> could be anywhere from 10% to 44%: Luka Dončić is scoring so much that history can't tell how much that will help. These odds will change as the season goes on.</p>
+</section>
+
+<!-- 14 -->
+<section class="chapter" id="ch14" data-title="14 · Explore">
+  <p class="kicker">Chapter 14</p>
+  <h2>Explore it yourself</h2>
+  <p>Look up any team, player or champion since 1983-84.</p>
+  <div class="figure">
+    <div class="tabs" role="tablist">
+      <button type="button" class="on" data-tab="teams">Teams</button>
+      <button type="button" data-tab="players">Players</button>
+      <button type="button" data-tab="champions">Champions</button>
+    </div>
+    <div id="explore"><p class="sub">Loading…</p></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>Star Power vs Balance</strong> is a data project by <a href="https://github.com/DK-code8">DK-code8</a>. Data: NBA statistics (stats.nba.com) via the open-source <code>nba_api</code> library, 1983-84 to 2026-27.</p>
+  <details>
+    <summary>How the analysis was done</summary>
+    <p>Data stored in SQLite, with features built in SQL. Regressions with stats compared within each season, uncertainty grouped by season, and models tested on seasons they never saw. Seven robustness checks, a replication on 1983-96, a test using last season's scoring, and a within-team star-absence analysis. Title odds from a within-season model trained on early-season snapshots.</p>
+    <p>Code, data pipeline and notebooks: <a href="https://github.com/DK-code8/nba-star-power-vs-balance">github.com/DK-code8/nba-star-power-vs-balance</a>.</p>
+  </details>
+  <p id="built-note"></p>
+</footer>
+
+<div class="tooltip" id="tooltip" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/explore.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

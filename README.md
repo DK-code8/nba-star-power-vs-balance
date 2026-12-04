@@ -77,7 +77,7 @@ The same models on 13 earlier seasons (331 team-seasons) that played no part in 
 ### Star absences: the same team with and without its top scorer
 Stars miss games through injury and rest, while the season, coach and teammates stay the same. Comparing each team
 with itself across about 84,000 games (1983-2026):
-- **Losing the top scorer costs about 2.7 points per game**, cutting the chance of winning from 51% to 42%.
+- **Losing the top scorer costs about 2.7 points per game**, cutting the chance of winning from 51% to 43%.
 - **Star value is real:** losing a top-10 scorer costs 3.9 points, against 2.1 for a non-star top scorer.
 - **Balance is insurance:** balanced teams lose 1.6 points without their top scorer, concentrated teams 3.8.
 - These hold for injury-like absences only, with the end of the season included, and in both eras.
